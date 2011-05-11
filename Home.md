@@ -1,3 +1,3 @@
 Welcome to the GameQ wiki!
 
-* [[Game Support List]] - List of supported games
+* [[Supported Games List]] - List of (un)supported games

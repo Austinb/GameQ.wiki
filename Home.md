@@ -2,9 +2,7 @@
 General information about GameQ
 
 ## Status
->Please note that I am in the middle of doing a full rewrite to make GameQ more robust and extensible. Also to bring all the code up to PHP 5.3+ base which means version 2 will not work with PHP versions < 5.3.  
-
-Also version 2 will start out with only currently played servers (games & voice) meaning old, unsupported or unplayed games will not be added by default but you are welcome to add your own (new & old games/voice servers) and post a pull request to have them included.  Please provide a test ip:port for any new servers added<
+>Please note that I am in the middle of doing a full rewrite to make GameQ more robust and extensible. Also to bring all the code up to PHP 5.3+ base which means version 2 will not work with PHP versions < 5.3. Also version 2 will start out with only currently played servers (games & voice) meaning old, unsupported or unplayed games will not be added by default but you are welcome to add your own (new & old games/voice servers) and post a pull request to have them included.  Please provide a test ip:port for any new servers added<
 
 ### Sections
 * [[Supported Servers List v2]] - List of (un)supported servers (game & voice) for GameQ version 2.x

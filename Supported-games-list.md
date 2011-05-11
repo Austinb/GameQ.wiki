@@ -1,4 +1,6 @@
-# Supported Games - Protocol (1)
+# GameQ Games List
+
+## Supported Games - Protocol (1)
 * Age of Chivalry - Source
 * Alien Swarm - Source
 * Age of Empires II - _Untested_
@@ -22,10 +24,10 @@
 * Brink - Source
 * Call of Juarez - _Untested_
 
-# Unsupported Games
+## Unsupported Games
 * Call of Duty: Black Ops - Unable to find information the protocol for the return since it seems to not be Quake3 protocol any more. 
 
-## Footnotes
+### Footnotes
 1. Protocol Types
-* Gamespy vX - Specific Version of the GameSpy Protocol
-* Source - Valve Source Engine Based Games
+    * Gamespy vX - Specific Version of the GameSpy Protocol
+    * Source - Valve Source Engine Based Games

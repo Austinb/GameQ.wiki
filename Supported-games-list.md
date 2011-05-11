@@ -1,4 +1,4 @@
-# GameQ Games List
+# GameQ Games List Version 1
 
 ## Supported Games - Protocol (1)
 * Age of Chivalry - Source

@@ -23,9 +23,26 @@
 * Breed - _Untested_
 * Brink - Source
 * Call of Juarez - _Untested_
+* Chaser - _Untested_
+* Chrome - _Untested_
+* Codename Eagle - _Untested_
+* Commandos 3: Destination Berlin - _Untested_
+* C&C: Renegade - _Untested_
+* Contract J.A.C.K - _Untested_
+* Cross Racing Championship - _Untested_
+* Counter-Strike 2d - _Untested_
+* Counter-Strike 1.6 - Source
+* Counter-Strike: Source - Source
+* Counter-Strike: Condition Zero - Source
+* Crysis - _Untested_
+* Crysis 2 - _Untested_
+* Crysis Warhead - _Untested_
+* Crysis Wars - _Untested_
+* Daikatana - _Untested_
+
 
 ## Unsupported Games
-* Call of Duty: Black Ops - Unable to find information the protocol for the return since it seems to not be Quake3 protocol any more. 
+* Call of Duty: Black Ops - Unable to find information the protocol for the return since it seems to not be Quake3 protocol any more. Also only one server provider is providing servers for this game for some stupid reason.
 
 ### Footnotes
 1. Protocol Types

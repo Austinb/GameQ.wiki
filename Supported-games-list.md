@@ -39,7 +39,8 @@
 * Crysis Warhead - _Untested_
 * Crysis Wars - _Untested_
 * Daikatana - _Untested_
-
+* Day of Defeat - Source
+* Day of Defeat: Source - Source
 
 ## Unsupported Games
 * Call of Duty: Black Ops - Unable to find information the protocol for the return since it seems to not be Quake3 protocol any more. Also only one server provider is providing servers for this game for some stupid reason.

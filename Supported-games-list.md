@@ -42,8 +42,12 @@
 * Day of Defeat - Source
 * Day of Defeat: Source - Source
 
+List unfinished
+
 ## Unsupported Games
 * Call of Duty: Black Ops - Unable to find information the protocol for the return since it seems to not be Quake3 protocol any more. Also only one server provider is providing servers for this game for some stupid reason.
+
+List unfinished
 
 ### Footnotes
 1. Protocol Types

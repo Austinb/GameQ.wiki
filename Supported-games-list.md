@@ -1,4 +1,4 @@
-# GameQ Games List Version 1
+# GameQ Servers List Version 1
 
 > NOTE: Version 1 is no longer being supported due to the lack of flexibility such as being able to pass options to specific protocol requests.  I will merge in any changes or new protocols that will fit into the old v1 schema.  Please post a pull request to have your changes merged into the v1 branch.
 

@@ -1,5 +1,5 @@
 # GameQ Supported Servers List Version 2
-## Game Servers - (Protocol(1))
+## Supported Game Servers - (Protocol(1))
 * Brink (A2S) - Note: Server query port is server port+1
 * Counter-Strike 1.6 (A2S)
 * Counter-Strike: Condition Zero (A2S)
@@ -15,5 +15,15 @@
 * Team Fortress 2 (A2S)
 * Zombie Panic: Source (A2S)
 
-## Voice Servers
+A game you want not listed here?  Fork and make your own or [[request it be added|https://github.com/Austinb/GameQ/issues]].
 
+## Supported Voice Servers
+None yet
+
+## Unsupported game & Voice Servers
+* Teamspeak 2 - Is anyone actually still using this?
+
+### Footnotes
+1. Protocol Types
+    * Gamespy vX - Specific Version of the GameSpy Protocol
+    * A2S - Valve Source Engine Based Games (AKA Source)

@@ -15,10 +15,12 @@
 * Team Fortress 2 (A2S)
 * Zombie Panic: Source (A2S)
 
-A game you want not listed here?  Fork and make your own or [[request it be added|https://github.com/Austinb/GameQ/issues]].
+A game server you want not listed here?  Fork and make your own or [[request it be added|https://github.com/Austinb/GameQ/issues]].
 
 ## Supported Voice Servers
 None yet
+
+A voice server you want not listed here?  Fork and make your own or [[request it be added|https://github.com/Austinb/GameQ/issues]].
 
 ## Unsupported game & Voice Servers
 * Teamspeak 2 - Is anyone actually still using this?

@@ -2,6 +2,8 @@
 ## Supported Game Servers - (Protocol(1))
 All games listed here should be working with the latest versions.  If not please [[let us know|https://github.com/Austinb/GameQ/issues/new]]!
 
+* Age of Chivalry (A2S)
+* Alien Swarm (A2S)
 * Brink (A2S) - Note: Server query port is server port+1
 * Battlefield Vietnam (Gamespy v2)
 * Counter-Strike 1.6 (A2S)
@@ -13,6 +15,7 @@ All games listed here should be working with the latest versions.  If not please
 * Garry's Mod (A2S)
 * Half Life Deathmatch (A2S)
 * Half Life 2: Deathmatch (A2S)
+* Insurgency (A2S) - Untested: Return compressed?
 * Natural Selection (A2S)
 * Team Fortress Classic (A2S)
 * Team Fortress 2 (A2S)

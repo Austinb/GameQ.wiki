@@ -15,7 +15,7 @@ All games listed here should be working with the latest versions.  If not please
 * Garry's Mod (A2S)
 * Half Life Deathmatch (A2S)
 * Half Life 2: Deathmatch (A2S)
-* Insurgency (A2S) - Untested: Return compressed?
+* Insurgency (A2S) - Compressed: Rules
 * Natural Selection (A2S)
 * Team Fortress Classic (A2S)
 * Team Fortress 2 (A2S)

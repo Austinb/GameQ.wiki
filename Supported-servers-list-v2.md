@@ -1,6 +1,9 @@
 # GameQ Supported Servers List Version 2
 ## Supported Game Servers - (Protocol(1))
+All games listed here should be working with the latest versions.  If not please [[let us know|https://github.com/Austinb/GameQ/issues]]!
+
 * Brink (A2S) - Note: Server query port is server port+1
+* Battlefield Vietnam (Gamespy v2)
 * Counter-Strike 1.6 (A2S)
 * Counter-Strike: Condition Zero (A2S)
 * Counter-Strike: Source (A2S) 

@@ -1,6 +1,6 @@
 # GameQ Supported Servers List Version 2
 ## Supported Game Servers - (Protocol(1))
-All games listed here should be working with the latest versions.  If not please [[let us know|https://github.com/Austinb/GameQ/issues]]!
+All games listed here should be working with the latest versions.  If not please [[let us know|https://github.com/Austinb/GameQ/issues/new]]!
 
 * Brink (A2S) - Note: Server query port is server port+1
 * Battlefield Vietnam (Gamespy v2)
@@ -18,12 +18,12 @@ All games listed here should be working with the latest versions.  If not please
 * Team Fortress 2 (A2S)
 * Zombie Panic: Source (A2S)
 
-A game server you want not listed here?  Fork and make your own or [[request it be added|https://github.com/Austinb/GameQ/issues]].
+A game server you want not listed here?  Fork and make your own or [[request it be added|https://github.com/Austinb/GameQ/issues/new]].
 
 ## Supported Voice Servers
 None yet
 
-A voice server you want not listed here?  Fork and make your own or [[request it be added|https://github.com/Austinb/GameQ/issues]].
+A voice server you want not listed here?  Fork and make your own or [[request it be added|https://github.com/Austinb/GameQ/issues/new]].
 
 ## Unsupported game & Voice Servers
 * Teamspeak 2 - Is anyone actually still using this?

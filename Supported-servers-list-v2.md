@@ -2,7 +2,7 @@
 ## Supported Game Servers
 All games listed here should be working with the latest versions.  If not please [[let us know|https://github.com/Austinb/GameQ/issues/new]]!
 
-List format: Gamename (Protocol([1][footnote_1])) - Relevant notes or information
+List format: Game Name (Protocol(1)) - Relevant notes or information
 
 * Age of Chivalry (A2S)
 * Alien Swarm (A2S)
@@ -40,7 +40,7 @@ A voice server you want not listed here?  Fork and make your own or [[request it
 * Teamspeak 2 - Is anyone actually still using this?
 
 ### Footnotes
-[footnote_1]: Protocol Types
+1. Protocol Types
     * A2S - Valve Source Engine Based Games (AKA Source)
     * ASE - All-seeing Eye
     * Gamespy vX - Specific Version of the GameSpy Protocol

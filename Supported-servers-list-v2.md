@@ -6,10 +6,10 @@ All games listed here should be working with the latest versions.  If not please
 * Alien Swarm (A2S)
 * America's Army (Gamespy v2) - Server query port is server port+1
 * Brink (A2S) - Server query port is server port+1
-* Battlefield 1942 (Gamespy v1) - Server query port is 23000
-* Battlefield 2 (Gamespy v3) - Server query port is 29900 (testing)
-* Battlefield 2142 (Gamespy v3) - Server query port is 29900 (testing)
-* Battlefield Vietnam (Gamespy v2) - Server query port is 23000
+* Battlefield 1942 (Gamespy v1) - Default server query port is 23000
+* Battlefield 2 (Gamespy v3) - Default server query port is 29900 (testing)
+* Battlefield 2142 (Gamespy v3) - Default server query port is 29900 (testing)
+* Battlefield Vietnam (Gamespy v2) - Default server query port is 23000
 * Counter-Strike 1.6 (A2S)
 * Counter-Strike: Condition Zero (A2S)
 * Counter-Strike: Source (A2S) 

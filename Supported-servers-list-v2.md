@@ -1,8 +1,8 @@
 # GameQ Supported Servers List Version 2
 ## Supported Game Servers
-Format: Gamename (Protocol1) - Relevant notes or information
-
 All games listed here should be working with the latest versions.  If not please [[let us know|https://github.com/Austinb/GameQ/issues/new]]!
+
+List format: Gamename (Protocol1) - Relevant notes or information
 
 * Age of Chivalry (A2S)
 * Alien Swarm (A2S)

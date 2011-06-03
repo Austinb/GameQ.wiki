@@ -4,7 +4,8 @@ All games listed here should be working with the latest versions.  If not please
 
 * Age of Chivalry (A2S)
 * Alien Swarm (A2S)
-* Brink (A2S) - Note: Server query port is server port+1
+* America's Army (Gamespy v2) - Server query port is server port+1
+* Brink (A2S) - Server query port is server port+1
 * Battlefield Vietnam (Gamespy v2)
 * Counter-Strike 1.6 (A2S)
 * Counter-Strike: Condition Zero (A2S)
@@ -15,7 +16,9 @@ All games listed here should be working with the latest versions.  If not please
 * Garry's Mod (A2S)
 * Half Life Deathmatch (A2S)
 * Half Life 2: Deathmatch (A2S)
-* Insurgency (A2S) - Compressed: Rules
+* Insurgency (A2S) - Compressed Response(s): Rules
+* Left 4 Dead (A2S)
+* Left 4 Dead 2 (A2S)
 * Natural Selection (A2S)
 * Team Fortress Classic (A2S)
 * Team Fortress 2 (A2S)

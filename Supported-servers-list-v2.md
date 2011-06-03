@@ -40,7 +40,7 @@ A voice server you want not listed here?  Fork and make your own or [[request it
 * Teamspeak 2 - Is anyone actually still using this?
 
 ### Footnotes
-[footnote_1]1. Protocol Types
+[footnote_1]: Protocol Types
     * A2S - Valve Source Engine Based Games (AKA Source)
     * ASE - All-seeing Eye
     * Gamespy vX - Specific Version of the GameSpy Protocol

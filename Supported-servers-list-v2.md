@@ -9,7 +9,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * America's Army (Gamespy v2) - Server query port is server port+1
 * Brink (A2S) - Server query port is server port+1
 * Battlefield 1942 (Gamespy v1) - Default server query port is 23000
-* Battlefield 2 (Gamespy v3) - Default server query port is 29900 (testing)
+* Battlefield 2 (Gamespy v3) - Default server query port is 29900
 * Battlefield 2142 (Gamespy v3) - Default server query port is 29900 (testing)
 * Battlefield Vietnam (Gamespy v2) - Default server query port is 23000
 * Counter-Strike 1.6 (A2S)
@@ -27,6 +27,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Natural Selection (A2S)
 * Team Fortress Classic (A2S)
 * Team Fortress 2 (A2S)
+* Unreal Tournament 3 (Gamespy v3) (testing) - Default port 6500. Requires same socket as challenge.
 * Zombie Panic: Source (A2S)
 
 A game server you want not listed here?  Fork and make your own or [[request it be added|https://github.com/Austinb/GameQ/issues/new]].

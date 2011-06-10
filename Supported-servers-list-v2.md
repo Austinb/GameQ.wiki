@@ -30,9 +30,11 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Left 4 Dead (A2S)
 * Left 4 Dead 2 (A2S)
 * Natural Selection (A2S)
+* Quake 3 (Quake 3)
 * Team Fortress Classic (A2S)
 * Team Fortress 2 (A2S)
 * Unreal Tournament 3 (Gamespy v3) (testing) - Default port 6500. Requires same socket as challenge.
+* Wolfenstein Enemy Territory (Quake 3)
 * Zombie Panic: Source (A2S)
 
 A game server you want not listed here?  Fork and make your own or [[request it be added|https://github.com/Austinb/GameQ/issues/new]].

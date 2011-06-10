@@ -12,11 +12,11 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Battlefield 2 (Gamespy v3) - Default server query port is 29900
 * Battlefield 2142 (Gamespy v3) - Default server query port is 29900 (testing)
 * Battlefield Vietnam (Gamespy v2) - Default server query port is 23000
-* Call of Duty (Quake3)
-* Call of Duty 2 (Quake3)
-* Call of Duty 4 (Quake3)
-* Call of Duty: United Offensive (Quake3)
-* Call of Duty: World at War (Quake3)
+* Call of Duty (Quake 3)
+* Call of Duty 2 (Quake 3)
+* Call of Duty 4 (Quake 3)
+* Call of Duty: United Offensive (Quake 3)
+* Call of Duty: World at War (Quake 3)
 * Counter-Strike 1.6 (A2S)
 * Counter-Strike: Condition Zero (A2S)
 * Counter-Strike: Source (A2S) 
@@ -49,5 +49,7 @@ A voice server you want not listed here?  Fork and make your own or [[request it
 1. Protocol Types
     * A2S - Valve Source Engine Based Games (AKA Source)
     * ASE - All-seeing Eye
-    * Gamespy vX - Specific Version of the GameSpy Protocol
+    * Gamespy vX - Specific Version of the GameSpy Query Protocol
+    * Quake X - Specific version of the Quake Query Protocol
+
 

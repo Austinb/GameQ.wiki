@@ -31,6 +31,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Left 4 Dead 2 (A2S)
 * Natural Selection (A2S)
 * Quake 3 (Quake 3)
+* Soldier of Fortune 2 (Quake 3)
 * Team Fortress Classic (A2S)
 * Team Fortress 2 (A2S)
 * Unreal Tournament 3 (Gamespy v3) (testing) - Default port 6500. Requires same socket as challenge.

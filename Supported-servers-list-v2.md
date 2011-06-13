@@ -27,6 +27,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Half Life Deathmatch (A2S)
 * Half Life 2: Deathmatch (A2S)
 * Insurgency (A2S) - Compressed Response(s): Rules
+* Killing Floor (Gamespy v3?) - Testing
 * Left 4 Dead (A2S)
 * Left 4 Dead 2 (A2S)
 * Natural Selection (A2S)
@@ -36,6 +37,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Team Fortress 2 (A2S)
 * Unreal Tournament 3 (Gamespy v3) (testing) - Default port 6500. Requires same socket as challenge.
 * Wolfenstein Enemy Territory (Quake 3)
+* Zombie Master (A2S) - Testing
 * Zombie Panic: Source (A2S)
 
 A game server you want not listed here?  Fork and make your own or [[request it be added|https://github.com/Austinb/GameQ/issues/new]].

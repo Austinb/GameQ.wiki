@@ -38,7 +38,8 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Soldier of Fortune 2 (Quake 3)
 * Team Fortress Classic (A2S)
 * Team Fortress 2 (A2S)
-* Unreal (Gamespy v1)
+* Unreal Tournament (Gamespy v1)
+* Unreal Tournament 2004 (Unreal v2) - Testing
 * Unreal Tournament 3 (Gamespy v3) - Default port 6500
 * Wolfenstein Enemy Territory (Quake 3)
 * Zombie Master (A2S) - Compressed Response(s): Rules
@@ -60,5 +61,6 @@ A voice server you want not listed here?  Fork and make your own or [[request it
     * ASE - All-seeing Eye
     * Gamespy vX - Specific Version of the GameSpy Query Protocol
     * Quake X - Specific version of the Quake Query Protocol
+    * Unreal X - Specific version of the Unreal Query Protocol
 
 

@@ -9,7 +9,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * America's Army (Gamespy v2) - Server query port is server port+1
 * Brink (A2S) - Server query port is server port+1
 * Battlefield 1942 (Gamespy v1) - Default server query port is 23000
-* Battlefield 2 (Gamespy v3) - Default server query port is 29900
+* Battlefield 2 (Gamespy v3) - Default server query port is 29900, Is GS v3 but challenge is not required
 * Battlefield 2142 (Gamespy v3) - Default server query port is 29900
 * Battlefield Vietnam (Gamespy v2) - Default server query port is 23000
 * Call of Duty (Quake 3)

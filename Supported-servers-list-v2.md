@@ -10,7 +10,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Brink (A2S) - Server query port is server port+1
 * Battlefield 1942 (Gamespy v1) - Default server query port is 23000
 * Battlefield 2 (Gamespy v3) - Default server query port is 29900
-* Battlefield 2142 (Gamespy v3) - Default server query port is 29900 (testing)
+* Battlefield 2142 (Gamespy v3) - Default server query port is 29900
 * Battlefield Vietnam (Gamespy v2) - Default server query port is 23000
 * Call of Duty (Quake 3)
 * Call of Duty 2 (Quake 3)
@@ -27,7 +27,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Half Life Deathmatch (A2S)
 * Half Life 2: Deathmatch (A2S)
 * Insurgency (A2S) - Compressed Response(s): Rules
-* Killing Floor (Gamespy v3?) - Testing
+* Killing Floor (Gamespy v3?) - Testing, need server
 * Left 4 Dead (A2S)
 * Left 4 Dead 2 (A2S)
 * Natural Selection (A2S)

@@ -35,7 +35,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Soldier of Fortune 2 (Quake 3)
 * Team Fortress Classic (A2S)
 * Team Fortress 2 (A2S)
-* Unreal Tournament 3 (Gamespy v3) (testing) - Default port 6500. Requires same socket as challenge.
+* Unreal Tournament 3 (Gamespy v3) - Default port 6500
 * Wolfenstein Enemy Territory (Quake 3)
 * Zombie Master (A2S) - Testing
 * Zombie Panic: Source (A2S)

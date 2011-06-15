@@ -37,7 +37,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Team Fortress 2 (A2S)
 * Unreal Tournament 3 (Gamespy v3) - Default port 6500
 * Wolfenstein Enemy Territory (Quake 3)
-* Zombie Master (A2S) - Testing
+* Zombie Master (A2S) - Compressed Response(s): Rules
 * Zombie Panic: Source (A2S)
 
 A game server you want not listed here?  Fork and make your own or [[request it be added|https://github.com/Austinb/GameQ/issues/new]].

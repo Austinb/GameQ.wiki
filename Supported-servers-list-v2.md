@@ -30,7 +30,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Half Life Deathmatch (A2S)
 * Half Life 2: Deathmatch (A2S)
 * Insurgency (A2S) - Compressed Response(s): Rules
-* Killing Floor (Gamespy v3?) - Testing, need server
+* Killing Floor (Unreal 2) - Testing, need server
 * Left 4 Dead (A2S)
 * Left 4 Dead 2 (A2S)
 * Natural Selection (A2S)
@@ -38,6 +38,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Soldier of Fortune 2 (Quake 3)
 * Team Fortress Classic (A2S)
 * Team Fortress 2 (A2S)
+* Unreal (Gamespy v1)
 * Unreal Tournament 3 (Gamespy v3) - Default port 6500
 * Wolfenstein Enemy Territory (Quake 3)
 * Zombie Master (A2S) - Compressed Response(s): Rules

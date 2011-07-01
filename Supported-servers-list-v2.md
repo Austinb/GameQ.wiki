@@ -33,7 +33,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Half Life Deathmatch (A2S)
 * Half Life 2: Deathmatch (A2S)
 * Insurgency (A2S) - Compressed Response(s): Rules
-* Killing Floor (Unreal 2) - Testing, need server
+* Killing Floor (Unreal 2)
 * Left 4 Dead (A2S)
 * Left 4 Dead 2 (A2S)
 * Natural Selection (A2S)
@@ -42,7 +42,8 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Team Fortress Classic (A2S)
 * Team Fortress 2 (A2S)
 * Unreal Tournament (Gamespy v1)
-* Unreal Tournament 2004 (Unreal v2) - Testing
+* Unreal Tournament 2003 (Unreal v2) - Testing, Server query port is server port+10
+* Unreal Tournament 2004 (Unreal v2) - Testing, Server query port is server port+10
 * Unreal Tournament 3 (Gamespy v3) - Default port 6500
 * Wolfenstein Enemy Territory (Quake 3)
 * Zombie Master (A2S) - Compressed Response(s): Rules

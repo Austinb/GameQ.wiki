@@ -59,8 +59,15 @@ A voice server you want not listed here?  Fork and make your own or [[request it
 ## Pending Game Servers
 List of servers looking to support
 
-* Unreal Tournament 2003 (Unreal v2) - Testing, Server query port is server port+10
-* Unreal Tournament 2004 (Unreal v2) - Testing, Server query port is server port+10
+List format: Game Name (Protocol(1)) - Relevant notes or information
+* Aliens vs Predator 2 (Gamespy v1)
+* Tom Clancy's Rainbow Six 3: Ravenshield (Unknown)
+* Tribes (Custom)
+* Tribes 2 (Custom)
+* Tribes: Vengence (Gamespy v2)
+* Unreal Tournament 2003 (Unreal v2) - Server query port is server port+10
+* Unreal Tournament 2004 (Unreal v2) - Server query port is server port+10
+* Warsow (Custom)
 
 ## Pending Voice Servers
 List of servers looking to support

@@ -7,6 +7,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Age of Chivalry (A2S)
 * Alien Swarm (A2S)
 * America's Army (Gamespy v2) - Server query port is server port+1
+* America's Army 3 (Custom) - Default server query port is 39300
 * Armed Assault (Gamespy v2)
 * Armed Assault 2 (Gamespy v2)
 * Armed Assault 2: Operation Arrowhead (Gamespy v2)
@@ -52,17 +53,21 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 A game server you want not listed here?  Fork and make your own or [[request it be added|https://github.com/Austinb/GameQ/issues/new]].
 
 ## Supported Voice Servers
-None yet
+Pending List (None Added)
+* Mohawk
+* Teamspeak 3
+* Ventrilo
 
 A voice server you want not listed here?  Fork and make your own or [[request it be added|https://github.com/Austinb/GameQ/issues/new]].
 
-## Unsupported game & Voice Servers
+## Unsupported Game & Voice Servers
 * Teamspeak 2 - Is anyone actually still using this?
 
 ### Footnotes
 1. Protocol Types
     * A2S - Valve Source Engine Based Games (AKA Source)
     * ASE - All-seeing Eye
+    * Custom - Uses a custom query protocol for the specific game only.
     * Gamespy vX - Specific Version of the GameSpy Query Protocol
     * Quake X - Specific version of the Quake Query Protocol
     * Unreal X - Specific version of the Unreal Query Protocol

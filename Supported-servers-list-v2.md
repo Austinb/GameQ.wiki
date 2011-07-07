@@ -16,6 +16,8 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Battlefield 2 (Gamespy v3) - Default server query port is 29900, Is GS v3 but challenge is not required
 * Battlefield 2142 (Gamespy v3) - Default server query port is 29900
 * Battlefield Vietnam (Gamespy v2) - Default server query port is 23000
+* Battlefield Bad Company 2 (Custom) - Default server query port is 48888
+* Battlefield Bad Company 2: Vietnam (Custom) - Default server query port is 48888
 * Call of Duty (Quake 3)
 * Call of Duty 2 (Quake 3)
 * Call of Duty 4 (Quake 3)

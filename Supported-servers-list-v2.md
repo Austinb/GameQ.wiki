@@ -44,8 +44,6 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Team Fortress Classic (A2S)
 * Team Fortress 2 (A2S)
 * Unreal Tournament (Gamespy v1)
-* Unreal Tournament 2003 (Unreal v2) - Testing, Server query port is server port+10
-* Unreal Tournament 2004 (Unreal v2) - Testing, Server query port is server port+10
 * Unreal Tournament 3 (Gamespy v3) - Default port 6500
 * Wolfenstein Enemy Territory (Quake 3)
 * Zombie Master (A2S) - Compressed Response(s): Rules
@@ -54,13 +52,20 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 A game server you want not listed here?  Fork and make your own or [[request it be added|https://github.com/Austinb/GameQ/issues/new]].
 
 ## Supported Voice Servers
-Pending List (None Added)
+None Yet
 
+A voice server you want not listed here?  Fork and make your own or [[request it be added|https://github.com/Austinb/GameQ/issues/new]].
+
+## Pending Game Servers
+List of servers looking to support
+* Unreal Tournament 2003 (Unreal v2) - Testing, Server query port is server port+10
+* Unreal Tournament 2004 (Unreal v2) - Testing, Server query port is server port+10
+
+## Pending Voice Servers
+List of servers looking to support
 * Mohawk
 * Teamspeak 3
 * Ventrilo
-
-A voice server you want not listed here?  Fork and make your own or [[request it be added|https://github.com/Austinb/GameQ/issues/new]].
 
 ## Unsupported Game Servers
 * Breach - No info available

@@ -58,11 +58,13 @@ A voice server you want not listed here?  Fork and make your own or [[request it
 
 ## Pending Game Servers
 List of servers looking to support
+
 * Unreal Tournament 2003 (Unreal v2) - Testing, Server query port is server port+10
 * Unreal Tournament 2004 (Unreal v2) - Testing, Server query port is server port+10
 
 ## Pending Voice Servers
 List of servers looking to support
+
 * Mohawk
 * Teamspeak 3
 * Ventrilo

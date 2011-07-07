@@ -32,6 +32,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Crysis Wars (Gamespy v3)
 * Day of Defeat (A2S)
 * Day of Defeat: Source (A2S)
+* Doom 3 (Doom 3)
 * Fortress Forever (A2S)
 * Garry's Mod (A2S)
 * Half Life Deathmatch (A2S)
@@ -42,6 +43,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Left 4 Dead 2 (A2S)
 * Natural Selection (A2S)
 * Quake 3 (Quake 3)
+* Quake 4 (Doom 3)
 * Soldier of Fortune 2 (Quake 3)
 * Team Fortress Classic (A2S)
 * Team Fortress 2 (A2S)
@@ -58,12 +60,12 @@ None Yet
 
 A voice server you want not listed here?  Fork and make your own or [[request it be added|https://github.com/Austinb/GameQ/issues/new]].
 
-## Pending Game Servers
+## Pending/Testing Game Servers
 List of servers looking to support
 
 List format: Game Name (Protocol(1)) - Relevant notes or information
 
-* Aliens vs Predator 2 (Gamespy v1)
+* Aliens vs Predator 2 (Gamespy v1) - Class added but need public server to test
 * Tom Clancy's Rainbow Six 3: Ravenshield (Unknown)
 * Tribes (Custom)
 * Tribes 2 (Custom)

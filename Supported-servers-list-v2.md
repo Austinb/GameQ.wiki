@@ -26,6 +26,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Counter-Strike: Source (A2S) 
 * Crysis (Gamespy v3)
 * Crysis 2 (Gamespy v3)
+* Crysis Warhead (Gamespy v3)
 * Crysis Wars (Gamespy v3)
 * Day of Defeat (A2S)
 * Day of Defeat: Source (A2S)
@@ -61,7 +62,10 @@ Pending List (None Added)
 
 A voice server you want not listed here?  Fork and make your own or [[request it be added|https://github.com/Austinb/GameQ/issues/new]].
 
-## Unsupported Game & Voice Servers
+## Unsupported Game Servers
+* Breach - No info available
+
+## Unsupported Voice Servers
 * Teamspeak 2 - Is anyone actually still using this?
 
 ### Footnotes

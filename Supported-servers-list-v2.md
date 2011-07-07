@@ -54,6 +54,7 @@ A game server you want not listed here?  Fork and make your own or [[request it 
 
 ## Supported Voice Servers
 Pending List (None Added)
+
 * Mohawk
 * Teamspeak 3
 * Ventrilo

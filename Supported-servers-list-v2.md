@@ -33,10 +33,12 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Day of Defeat (A2S)
 * Day of Defeat: Source (A2S)
 * Doom 3 (Doom 3)
+* F.E.A.R. (Gamespy v2)
 * Fortress Forever (A2S)
 * Garry's Mod (A2S)
 * Half Life Deathmatch (A2S)
 * Half Life 2: Deathmatch (A2S)
+* Homefront (A2S)
 * Insurgency (A2S) - Compressed Response(s): Rules
 * Killing Floor (Unreal 2)
 * Left 4 Dead (A2S)
@@ -44,6 +46,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Natural Selection (A2S)
 * Quake 3 (Quake 3)
 * Quake 4 (Doom 3)
+* Red Orchestra: Ostfront 41-45 (Gamespy v1) - Server query port is server port+10
 * Soldier of Fortune 2 (Quake 3)
 * Team Fortress Classic (A2S)
 * Team Fortress 2 (A2S)
@@ -66,6 +69,7 @@ List of servers looking to support
 List format: Game Name (Protocol(1)) - Relevant notes or information
 
 * Aliens vs Predator 2 (Gamespy v1) - Class added but need public server to test
+* Frontlines: Fuel of War (Custom) - Server query port is server port+2. Need server to test player info.
 * Tom Clancy's Rainbow Six 3: Ravenshield (Unknown)
 * Tribes (Custom)
 * Tribes 2 (Custom)

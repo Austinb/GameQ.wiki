@@ -47,14 +47,17 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Left 4 Dead (A2S)
 * Left 4 Dead 2 (A2S)
 * Natural Selection (A2S)
+* Quake 2 (Quake 2)
 * Quake 3 (Quake 3)
 * Quake 4 (Doom 3)
 * Red Orchestra: Ostfront 41-45 (Gamespy v1) - Server query port is server port+10
+* Return to Castle Wolfenstein (Quake 3)
 * Soldier of Fortune 2 (Quake 3)
 * Team Fortress Classic (A2S)
 * Team Fortress 2 (A2S)
 * Unreal Tournament (Gamespy v1)
 * Unreal Tournament 3 (Gamespy v3) - Default port 6500
+* Warsow (Quake 3)
 * Wolfenstein Enemy Territory (Quake 3)
 * Zombie Master (A2S) - Compressed Response(s): Rules
 * Zombie Panic: Source (A2S)
@@ -79,7 +82,6 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Tribes: Vengence (Gamespy v2)
 * Unreal Tournament 2003 (Unreal v2) - Server query port is server port+10
 * Unreal Tournament 2004 (Unreal v2) - Server query port is server port+10
-* Warsow (Custom)
 
 ## Pending Voice Servers
 List of servers looking to support

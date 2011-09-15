@@ -13,7 +13,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Armed Assault 2: Operation Arrowhead (Gamespy v2)
 * Brink (A2S) - Server query port is server port+1
 * Battlefield 1942 (Gamespy v1) - Default server query port is 23000
-* Battlefield 2 (Gamespy v3) - Default server query port is 29900, Is GS v3 but challenge is not required
+* Battlefield 2 (Gamespy v3) - Default server query port is 29900, Is Gamespy v3 but challenge is not required
 * Battlefield 2142 (Gamespy v3) - Default server query port is 29900
 * Battlefield Vietnam (Gamespy v2) - Default server query port is 23000
 * Battlefield Bad Company 2 (Custom) - Default server query port is 48888
@@ -75,11 +75,12 @@ List of servers looking to support
 List format: Game Name (Protocol(1)) - Relevant notes or information
 
 * Aliens vs Predator 2 (Gamespy v1) - Class added but need public server to test
-* Minecraft - Appears not to have native query support. See: http://forums.bukkit.org/threads/dev-minequery-1-5-a-query-server-that-responds-with-server-info-1060.1358/
+* Battlefield 3 - Waiting on beta, probably TCP custom like BFBC2/V
 * Call of Duty: Black Ops - Requires server login to get info, need server to test with.
 * Enemy Territory: Quake Wars
 * Far Cry 2
 * Frontlines: Fuel of War (Custom) - Server query port is server port+2. Need server to test player info.
+* Minecraft - Appears not to have native query support. See: http://forums.bukkit.org/threads/dev-minequery-1-5-a-query-server-that-responds-with-server-info-1060.1358/
 * Red Faction
 * Rune: Halls of Valhalla
 * Savage: The Battle for Newerth

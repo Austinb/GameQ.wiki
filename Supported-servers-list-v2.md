@@ -76,6 +76,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 
 * Aliens vs Predator 2 (Gamespy v1) - Class added but need public server to test
 * Minecraft - Appears not to have native query support. See: http://forums.bukkit.org/threads/dev-minequery-1-5-a-query-server-that-responds-with-server-info-1060.1358/
+* Call of Duty: Black Ops - Requires server login to get info, need server to test with.
 * Enemy Territory: Quake Wars
 * Far Cry 2
 * Frontlines: Fuel of War (Custom) - Server query port is server port+2. Need server to test player info.

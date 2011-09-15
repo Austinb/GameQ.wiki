@@ -75,11 +75,22 @@ List of servers looking to support
 List format: Game Name (Protocol(1)) - Relevant notes or information
 
 * Aliens vs Predator 2 (Gamespy v1) - Class added but need public server to test
+* Minecraft - Appears not to have native query support. See: http://forums.bukkit.org/threads/dev-minequery-1-5-a-query-server-that-responds-with-server-info-1060.1358/
+* Enemy Territory: Quake Wars
+* Far Cry 2
 * Frontlines: Fuel of War (Custom) - Server query port is server port+2. Need server to test player info.
+* Red Faction
+* Rune: Halls of Valhalla
+* Savage: The Battle for Newerth
+* Shattered Horizons
+* Star Wars Battlefront II
+* Star Wars Jedi Knight II: Outcast
+* Star Wars Jedi Knight: Jedi Academy
+* Star Wars: Republic Commando
 * Tom Clancy's Rainbow Six 3: Ravenshield (Unknown)
 * Tribes (Custom)
 * Tribes 2 (Custom)
-* Tribes: Vengence (Gamespy v2)
+* Tribes: Vengeance (Gamespy v2)
 * Unreal Tournament 2003 (Unreal v2) - Server query port is server port+10
 * Unreal Tournament 2004 (Unreal v2) - Server query port is server port+10
 

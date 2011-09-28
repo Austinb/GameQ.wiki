@@ -46,7 +46,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Killing Floor (Unreal 2)
 * Left 4 Dead (A2S)
 * Left 4 Dead 2 (A2S)
-* Minecraft (Custom) - Requires Minequery plugin (https://github.com/vexsoftware/minequery/downloads). See also http://forums.bukkit.org/threads/dev-minequery-1-5-a-query-server-that-responds-with-server-info-1185.1358/
+* Minecraft (Custom) - Requires [Minequery plugin](https://github.com/vexsoftware/minequery/downloads). See also [info](http://forums.bukkit.org/threads/dev-minequery-1-5-a-query-server-that-responds-with-server-info-1185.1358/)
 * Natural Selection (A2S)
 * Quake 2 (Quake 2)
 * Quake 3 (Quake 3)

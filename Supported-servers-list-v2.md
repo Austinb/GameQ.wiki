@@ -15,9 +15,10 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Battlefield 1942 (Gamespy v1) - Default server query port is 23000
 * Battlefield 2 (Gamespy v3) - Default server query port is 29900, Is Gamespy v3 but challenge is not required
 * Battlefield 2142 (Gamespy v3) - Default server query port is 29900
-* Battlefield Vietnam (Gamespy v2) - Default server query port is 23000
+* Battlefield 3 (Custom) - Same as BFBC2 but return(s) are different.  Works with beta.
 * Battlefield Bad Company 2 (Custom) - Default server query port is 48888
 * Battlefield Bad Company 2: Vietnam (Custom) - Default server query port is 48888
+* Battlefield Vietnam (Gamespy v2) - Default server query port is 23000
 * Call of Duty (Quake 3)
 * Call of Duty 2 (Quake 3)
 * Call of Duty 4 (Quake 3)
@@ -46,7 +47,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Killing Floor (Unreal 2)
 * Left 4 Dead (A2S)
 * Left 4 Dead 2 (A2S)
-* Minecraft (Custom) - Requires [Minequery plugin](https://github.com/vexsoftware/minequery/downloads). See also [plugin info](http://forums.bukkit.org/threads/dev-minequery-1-5-a-query-server-that-responds-with-server-info-1185.1358/)
+* Minecraft (Minequery) - Requires [Minequery plugin](https://github.com/vexsoftware/minequery/downloads). See also [plugin info](http://forums.bukkit.org/threads/dev-minequery-1-5-a-query-server-that-responds-with-server-info-1185.1358/)
 * Natural Selection (A2S)
 * Quake 2 (Quake 2)
 * Quake 3 (Quake 3)
@@ -76,7 +77,6 @@ List of servers looking to support
 List format: Game Name (Protocol(1)) - Relevant notes or information
 
 * Aliens vs Predator 2 (Gamespy v1) - Class added but need public server to test
-* Battlefield 3 - Waiting on beta, probably TCP custom like BFBC2/V
 * Call of Duty: Black Ops - Requires server login to get info, need server to test with.
 * Enemy Territory: Quake Wars
 * Far Cry 2

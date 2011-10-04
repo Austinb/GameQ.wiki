@@ -116,6 +116,7 @@ List of servers looking to support
     * ASE - All-seeing Eye
     * Custom - Uses a custom query protocol for the specific game only.
     * Gamespy vX - Specific Version of the GameSpy Query Protocol
+    * Minequery - [Minequery plugin](https://github.com/vexsoftware/minequery/downloads)
     * Quake X - Specific version of the Quake Query Protocol
     * Unreal X - Specific version of the Unreal Query Protocol
 

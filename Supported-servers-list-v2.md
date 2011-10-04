@@ -84,7 +84,8 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Red Faction
 * Rune: Halls of Valhalla
 * Savage: The Battle for Newerth
-* Shattered Horizons
+* Shattered Horizons (A2S)
+* Synergy Mod (A2S)
 * Star Wars Battlefront II
 * Star Wars Jedi Knight II: Outcast
 * Star Wars Jedi Knight: Jedi Academy

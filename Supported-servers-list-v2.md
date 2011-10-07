@@ -34,6 +34,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Day of Defeat (A2S)
 * Day of Defeat: Source (A2S)
 * Doom 3 (Doom 3)
+* Enemy Territory: Quake Wars (Custom)
 * F.E.A.R. (Gamespy v2)
 * Fortress Forever (A2S)
 * Garry's Mod (A2S)
@@ -78,10 +79,8 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 
 * Aliens vs Predator 2 (Gamespy v1) - Class added but need public server to test
 * Call of Duty: Black Ops - Requires server login to get info, need server to test with.
-* Enemy Territory: Quake Wars
-* Far Cry 2
 * Frontlines: Fuel of War (Custom) - Server query port is server port+2. Need server to test player info.
-* Red Faction
+* Red Faction (Custom) - Class added but need public server to test
 * Rune: Halls of Valhalla
 * Savage: The Battle for Newerth
 * Shattered Horizons (A2S)
@@ -106,6 +105,8 @@ List of servers looking to support
 
 ## Unsupported Game Servers
 * Breach - No info available
+* Far Cry (ASE) - Too old
+* Far Cry 2 (ASE) - Too old
 
 ## Unsupported Voice Servers
 * Teamspeak 2 - Is anyone actually still using this?

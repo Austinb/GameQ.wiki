@@ -72,6 +72,7 @@ All servers listed here should be working with the latest versions. If not pleas
 
 List format: Voice Server Name (Protocol(1)) - Relevant notes or information
 
+* Teamspeak 3 (Custom)
 * Ventrilo (Custom) - Version 3.0.3+
 
 A voice server you want not listed here?  Fork and make your own or [[request it to be added|https://github.com/Austinb/GameQ/issues/new]].
@@ -104,7 +105,6 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 List of servers looking to support
 
 * Mohawk
-* Teamspeak 3
 
 ## Unsupported Game Servers
 * Breach - No info available

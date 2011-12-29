@@ -68,7 +68,8 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 A game server you want not listed here?  Fork and make your own or [[request it be added|https://github.com/Austinb/GameQ/issues/new]].
 
 ## Supported Voice Servers
-None Yet
+
+* Ventrilo (Custom) - Version 3.0.3+
 
 A voice server you want not listed here?  Fork and make your own or [[request it be added|https://github.com/Austinb/GameQ/issues/new]].
 
@@ -101,7 +102,6 @@ List of servers looking to support
 
 * Mohawk
 * Teamspeak 3
-* Ventrilo
 
 ## Unsupported Game Servers
 * Breach - No info available

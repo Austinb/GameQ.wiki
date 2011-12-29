@@ -65,13 +65,16 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Zombie Master (A2S) - Compressed Response(s): Rules
 * Zombie Panic: Source (A2S)
 
-A game server you want not listed here?  Fork and make your own or [[request it be added|https://github.com/Austinb/GameQ/issues/new]].
+A game server you want not listed here?  Fork and make your own or [[request it to be added|https://github.com/Austinb/GameQ/issues/new]].
 
 ## Supported Voice Servers
+All servers listed here should be working with the latest versions. If not please [[let us know|https://github.com/Austinb/GameQ/issues/new]]!
+
+List format: Voice Server Name (Protocol(1)) - Relevant notes or information
 
 * Ventrilo (Custom) - Version 3.0.3+
 
-A voice server you want not listed here?  Fork and make your own or [[request it be added|https://github.com/Austinb/GameQ/issues/new]].
+A voice server you want not listed here?  Fork and make your own or [[request it to be added|https://github.com/Austinb/GameQ/issues/new]].
 
 ## Pending/Testing Game Servers
 List of servers looking to support

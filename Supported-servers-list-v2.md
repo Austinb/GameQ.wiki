@@ -22,6 +22,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Call of Duty (Quake 3)
 * Call of Duty 2 (Quake 3)
 * Call of Duty 4 (Quake 3)
+* Call of Duty: Modern Warfare 3 (A2S) - Server query port != server client port
 * Call of Duty: United Offensive (Quake 3)
 * Call of Duty: World at War (Quake 3)
 * Counter-Strike 1.6 (A2S)

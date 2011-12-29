@@ -106,12 +106,10 @@ List of servers looking to support
 
 * Mohawk
 
-## Unsupported Game Servers
+## Unsupported Game & Voice Servers
 * Breach - No info available
 * Far Cry (ASE) - Too old
 * Far Cry 2 (ASE) - Too old
-
-## Unsupported Voice Servers
 * Teamspeak 2 - Is anyone actually still using this?
 
 ### Footnotes

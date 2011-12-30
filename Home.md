@@ -8,7 +8,7 @@ General information about GameQ
 * [[Supported Servers List v2]] - List of (un)supported servers (game & voice) for GameQ version 2.x.
 * [[Donations & Support]] - If you wish to donate some money, any small amount will do, to help support this project please donate via [PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=VAU2KADATP5PU).
 * [[How to Contribute]] - Info on how to add your own servers to this program and/or fix any issues.
-* [[License]] - GNU License information
+* [[License]] - GNU v3 License information
 
 ### Archive
 * [[Supported Games List]] - List of (un)supported games for GameQ version 1.x (Not being developed, will merge pull requests).

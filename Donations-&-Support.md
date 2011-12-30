@@ -2,4 +2,4 @@ Since GameQ is an Open Source project I rely on free time and the help of other 
 
 To donate please visit the GameQ Donation Page
 
-If you are unable to donate any money but still wish to contribute please check out the contribution section of the wiki. Coding support is just as important, if not more so, than monetary support. 
+If you are unable to donate any money but still wish to contribute please check out the [[How to Contribute]] section of the GameQ wiki. Coding support is just as important, if not more so, than monetary support. 

@@ -61,6 +61,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Team Fortress 2 (A2S)
 * Unreal Tournament (Gamespy v1)
 * Unreal Tournament 3 (Gamespy v3) - Default port 6500
+* Unreal Tournament 2004 (Unreal v2) - Server query port is server port+10
 * Warsow (Quake 3)
 * Wolfenstein Enemy Territory (Quake 3)
 * Zombie Master (A2S) - Compressed Response(s): Rules
@@ -84,7 +85,6 @@ List of servers looking to support
 List format: Game Name (Protocol(1)) - Relevant notes or information
 
 * Aliens vs Predator 2 (Gamespy v1) - Class added but need public server to test
-* Call of Duty: Black Ops - Requires server login to get info, need server to test with.
 * Frontlines: Fuel of War (Custom) - Server query port is server port+2. Need server to test player info.
 * Red Faction (Custom) - Class added but need public server to test
 * Rune: Halls of Valhalla
@@ -99,8 +99,6 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Tribes (Custom)
 * Tribes 2 (Custom)
 * Tribes: Vengeance (Gamespy v2)
-* Unreal Tournament 2003 (Unreal v2) - Server query port is server port+10
-* Unreal Tournament 2004 (Unreal v2) - Server query port is server port+10
 
 ## Pending Voice Servers
 List of servers looking to support
@@ -109,9 +107,11 @@ List of servers looking to support
 
 ## Unsupported Game & Voice Servers
 * Breach - No info available
+* Call of Duty: Black Ops - Requires server login to get info, need server to test with.
 * Far Cry (ASE) - Too old
 * Far Cry 2 (ASE) - Too old
 * Teamspeak 2 - Is anyone actually still using this?
+* Unreal Tournament 2003 (Unreal v2) - Server query port is server port+10, No servers available for testing
 
 ### Footnotes
 1. Protocol Types

@@ -74,6 +74,7 @@ All servers listed here should be working with the latest versions. If not pleas
 
 List format: Voice Server Name (Protocol(1)) - Relevant notes or information
 
+* Teamspeak 2 (Custom)
 * Teamspeak 3 (Custom)
 * Ventrilo (Custom) - Version 3.0.3+
 
@@ -110,7 +111,6 @@ List of servers looking to support
 * Call of Duty: Black Ops - Requires server login to get info, need server to test with.
 * Far Cry (ASE) - Too old
 * Far Cry 2 (ASE) - Too old
-* Teamspeak 2 - Is anyone actually still using this?
 * Unreal Tournament 2003 (Unreal v2) - Server query port is server port+10, No servers available for testing
 
 ### Footnotes

@@ -56,6 +56,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Quake 4 (Doom 3)
 * Red Orchestra: Ostfront 41-45 (Gamespy v1) - Server query port is server port+10
 * Return to Castle Wolfenstein (Quake 3)
+* San Andreas Multiplayer (Custom) - Player information will not be returned if count is over 100. [Info](http://wiki.sa-mp.com/wiki/Query_Mechanism#Limitations)
 * Soldier of Fortune 2 (Quake 3)
 * Team Fortress Classic (A2S)
 * Team Fortress 2 (A2S)

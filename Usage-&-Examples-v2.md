@@ -1,9 +1,11 @@
 ### Adding a server
 When adding a server to be queried you must provide at least 2 points of information: 
+
 * type - The type of game server
 * host - The ip:port of the server. (Port is optional and if omitted the default port for the server will be used)
 
 Optional information:
+
 * id - This is a unique string that gives you the ability to pull out the server information directly from the result set without having to iterate.  If this is omitted the information passed in 'host' will be used. 
 
 ### Available Options

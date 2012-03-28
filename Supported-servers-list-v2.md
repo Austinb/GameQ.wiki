@@ -49,6 +49,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Killing Floor (Unreal 2)
 * Left 4 Dead (A2S)
 * Left 4 Dead 2 (A2S)
+* Minecraft (Gamespy v4) - Requires Minecraft 1.8+ server.properties must have enable-query=true & query.port=25565 (or some open port). See: https://github.com/xPaw/PHP-Minecraft-Query
 * Minecraft (Minequery) - Requires [Minequery plugin](https://github.com/vexsoftware/minequery/downloads). See also [plugin info](http://forums.bukkit.org/threads/dev-minequery-1-5-a-query-server-that-responds-with-server-info-1185.1358/)
 * Natural Selection (A2S)
 * Quake 2 (Quake 2)
@@ -119,7 +120,7 @@ List of servers looking to support
     * A2S - Valve Source Engine Based Games (AKA Source)
     * ASE - All-seeing Eye
     * Custom - Uses a custom query protocol for the specific game only.
-    * Gamespy vX - Specific Version of the GameSpy Query Protocol
+    * Gamespy vX - Specific Version of the GameSpy Query Protocol (Note: v3 seems to be the same as v4)
     * Minequery - [Minequery plugin](https://github.com/vexsoftware/minequery/downloads)
     * Quake X - Specific version of the Quake Query Protocol
     * Unreal X - Specific version of the Unreal Query Protocol

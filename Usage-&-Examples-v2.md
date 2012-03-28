@@ -1,7 +1,7 @@
 ### Adding a server
 When adding a server to be queried you must provide at least 2 points of information: 
 
-* type - The type of game server
+* type - The type of game server. For a list of types see /examples/list.php or /gameq/protocols/*.php
 * host - The ip:port of the server. (Port is optional and if omitted the default port for the server will be used)
 
 Optional information:
@@ -17,6 +17,7 @@ Optional information:
 * stripcolor - Mainly used to strip special characters in a player's name which changes the color of the text within the game. Mainly found in Quake and Unreal based games. When this filter is applied it returns the player's name as plain text.
 
 ## Examples
+    <?php
     $servers = array(
         array(
             'type' => 'css', // Required
@@ -24,3 +25,24 @@ Optional information:
             'id' => 'my_server', // Optional
         ),
     );
+
+    // Init the class, only need this once
+    $gq = new GameQ(); // or $gq = GameQ::factory();
+    $gq->setOption('timeout', 5); // Seconds
+    $gq->setOption('debug', TRUE);
+    $gq->setFilter('normalise');
+    $gq->addServers($servers);
+
+    $results = $gq->requestData();
+    print_r($results);
+
+The above section can be written also as:
+
+    $results = GameQ::factory()
+        ->setOption('timeout', 5)
+        ->setOption('debug', TRUE)
+        ->setFilter('normalise')
+        ->addServers($servers)
+        ->requestData();
+
+    print_r($results);

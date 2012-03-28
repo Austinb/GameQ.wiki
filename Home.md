@@ -1,6 +1,4 @@
 #GameQ Wiki
-General information about GameQ
-
 ## Status
 Version 2 has been officially released.  It was rebuilt using PHP 5.3 as its base but it will still run on PHP 5.2.17. If you have any issues operating the library please post a [new issue](https://github.com/Austinb/GameQ/issues/new).
 

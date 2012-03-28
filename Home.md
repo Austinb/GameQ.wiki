@@ -2,7 +2,7 @@
 General information about GameQ
 
 ## Status
->Please note that I am in the middle of doing a full rewrite to make GameQ more robust and extensible. Also to bring all the code up to PHP 5.3+ base which means version 2 will not work with PHP versions < 5.3. Also version 2 will start out with only currently played servers (games & voice) meaning old, unsupported or unplayed games will not be added by default but you are welcome to add your own (new & old games/voice servers) and post a pull request to have them included.  Please provide a test ip:port for any new servers added so I can verify the code submitted works.
+Version 2 has been officially released.  It was rebuilt using PHP 5.3 as its base but it will still run on PHP 5.2.17. If you have any issues operating the library please post a [new issue](https://github.com/Austinb/GameQ/issues/new).
 
 ### Information
 * [[Usage & Examples v2]] - Version 2 Usage and Examples

@@ -14,7 +14,7 @@ Optional information:
 
 ### Available Filters
 * normalise - Normalize all of the common data across game servers.  For example this filter will always return keys such as gq_online, gq_address, gq_hostname, etc...
-* stripcolor - Mainly used to strip special characters in a player's name which changes the color of the text within the game. Mainly found in Quake and Unreal based games. When this filter is applied it returns the player's name as plain text.
+* stripcolor - Used to strip special characters in a player's name which changes the color of the text within the actual game. Mainly found in Quake and Unreal based games. When this filter is applied it returns the player's name as plain text.
 
 ## Examples
     <?php

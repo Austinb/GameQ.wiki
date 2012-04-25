@@ -117,7 +117,7 @@ List of servers looking to support
 
 ### Footnotes
 1. Protocol Types
-    * A2S - Valve Source Engine Based Games (AKA Source)
+    * A2S - [Valve Source Engine](https://developer.valvesoftware.com/wiki/Server_queries) Based Games (AKA Source)
     * ASE - All-seeing Eye
     * Custom - Uses a custom query protocol for the specific game only.
     * Gamespy vX - Specific Version of the GameSpy Query Protocol (Note: v3 seems to be the same as v4)

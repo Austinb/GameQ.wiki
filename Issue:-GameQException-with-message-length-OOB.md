@@ -14,3 +14,5 @@ This issue occurs for one of 2 reasons:
 2. This can happen if a game server modification (mod) adds extra information to the query response.  If this is the case please open a new issue with the server information and mods causing the issue.  Also please include the server ip:port so changes can be tested easily.  Note that this happens rarely.
 
     This can also happen if a game server's files are updated and includes a change to the query response(s). If the server's files include an update to the response to various queries please open a new issue as these are fairly easy to fix. Note that this is more common on newer games that are frequently updated.
+
+    if this issue occurs occasionally and it is not easily replicated it could be an issue with the actual game server's response(s).  Check the integrity of the game server and its configuration settings to make sure it is operating properly.  This issue can also occur if a server crash happened while the server was sending a response. 

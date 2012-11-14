@@ -16,5 +16,9 @@ Extras you might need:
 * [[How to Contribute]] - Info on how to add your own servers to this program and/or fix any issues.
 * [[License]] - GNU v3 License information
 
+### Known Issues & Solutions
+[[GameQ::socket_open Error creating socket to server]]
+Response OOB
+
 ### Archived Sections
 * [[Supported Games List]] - List of (un)supported games for GameQ version 1.x (Not being developed, will merge pull requests).

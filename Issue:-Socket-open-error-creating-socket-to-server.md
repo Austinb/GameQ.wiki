@@ -1,5 +1,5 @@
 ## Problem
-In debug mode GameQ returns an exception that looks similar to the following: PHP Fatal error:  Uncaught exception 'GameQException' with message 'GameQ::socket_open Error creating socket to server tcp://xxx.xxx.xxx.xxx:xxxx. Error: ' in /path/to/GameQ/GameQ.php...
+In debug mode GameQ returns an exception that looks similar to the following: PHP Fatal error:  Uncaught exception 'GameQException' with message 'GameQ::socket_open Error creating socket to server tcp://xxx.xxx.xxx.xxx:xxxxx. Error: ' in /path/to/GameQ/GameQ.php...
 
 ## Issue
 The issue that causes this error is one or a combination of the following:

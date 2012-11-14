@@ -23,4 +23,6 @@ GameQ is meant to be used by server administrators that have direct control or t
 * [[GameQException with message length OOB]]
 
 ### Archived Sections
+Old wiki pages not being updated any longer.  Left for historical reference.
+
 * [[Supported Games List]] - List of (un)supported games for GameQ version 1.x (Not being developed, will merge pull requests).

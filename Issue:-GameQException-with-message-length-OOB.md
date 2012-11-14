@@ -12,4 +12,5 @@ This issue occurs for one of 2 reasons:
 1. Check the data being added via addServer(s)() to be sure it is the proper server type.  GameQ does not attempt to test to see if the defined server type is the correct one.
 
 2. This can happen if a game server modification (mod) adds extra information to the query response.  If this is the case please open a new issue with the server information and mods causing the issue.  Also please include the server ip:port so changes can be tested easily.  Note that this happens rarely.
+
     This can also happen if a game server's files are updated and includes a change to the query response(s). If the server's files include an update to the response to various queries please open a new issue as these are fairly easy to fix. Note that this is more common on newer games that are frequently updated.

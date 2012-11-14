@@ -19,8 +19,8 @@ Extras you might need:
 ### Known Issues & Solutions
 GameQ is meant to be used by server administrators that have direct control or the ability to access and manage the servers and networks used by the servers being queried.  Using GameQ to query other servers may not be as consistent as expected due to network routing issues and firewalls blocking query ports. For some common issues and possible solutions please see the following list:
 
-* [[Socket open Error creating socket to server]]
-* [[GameQException with message length OOB]]
+* [[Issue: Socket open error creating socket to server]]
+* [[Issue: GameQException with message length OOB]]
 
 ### Archived Sections
 Old wiki pages not being updated any longer.  Left for historical reference.

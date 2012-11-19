@@ -49,6 +49,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Killing Floor (Unreal 2)
 * Left 4 Dead (A2S)
 * Left 4 Dead 2 (A2S)
+* Medal of Honor Warfighter (Custom) - Default server query port is 25200, protocol is same as Battlefield 3's protocol
 * Minecraft (Gamespy v4) - Requires Minecraft 1.8+ server.properties must have enable-query=true & query.port=25565 (or some open port). See: https://github.com/xPaw/PHP-Minecraft-Query
 * Minecraft (Minequery) - Requires [Minequery plugin](https://github.com/vexsoftware/minequery/downloads). See also [plugin info](http://forums.bukkit.org/threads/dev-minequery-1-5-a-query-server-that-responds-with-server-info-1185.1358/)
 * Natural Selection (A2S)

@@ -8,11 +8,11 @@ Optional information:
 
 * id - This is a unique string that gives you the ability to pull out the server information directly from the result set without having to iterate.  If this is omitted the information passed in 'host' will be used. 
 
-### Available Options
+### General Settings
 * timeout - Default: 3 seconds. Amount of time a server has to respond to a query before assuming the server is offline.
 * debug - Default: FALSE. When TRUE the program will exception out if there is an error with any of the servers being queried. When FALSE any server specific exceptions are ignored and that server is assumed to be offline and returned as such.
 
-#### Advanced Options
+### Advanced Settings
 * stream_timeout - Default: 400000 (microseconds).  This setting affects how long the stream_select() (see: http://php.net/manual/en/function.stream-select.php) waits to listen for response data before allowing the script to continue to process server responses.  Decreasing this value increases the amount of CPU usage.
 
 ### Available Filters

@@ -10,7 +10,10 @@ Optional information:
 
 ### Available Options
 * timeout - Default: 3 seconds. Amount of time a server has to respond to a query before assuming the server is offline.
-* debug - Default FALSE. When TRUE the program will exception out if there is an error with any of the servers being queried. When FALSE any server specific exceptions are ignored and that server is assumed to be offline and returned as such.
+* debug - Default: FALSE. When TRUE the program will exception out if there is an error with any of the servers being queried. When FALSE any server specific exceptions are ignored and that server is assumed to be offline and returned as such.
+
+#### Advanced Options
+* stream_timeout - Default: 400000 (microseconds).  This setting affects how long the stream_select() (see: http://php.net/manual/en/function.stream-select.php) waits to listen for response data before allowing the script to continue to process server responses.  Decreasing this value increases the amount of CPU usage.
 
 ### Available Filters
 * normalise - Normalize all of the common data across game servers.  For example this filter will always return keys such as gq_online, gq_address, gq_hostname, etc...

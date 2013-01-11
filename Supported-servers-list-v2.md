@@ -11,6 +11,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Armed Assault (Gamespy v2)
 * Armed Assault 2 (Gamespy v2)
 * Armed Assault 2: Operation Arrowhead (Gamespy v2)
+* Armed Assault 2: DayZ Mod (Gamespy v2)
 * Brink (A2S) - Server query port is server port+1
 * Battlefield 1942 (Gamespy v1) - Default server query port is 23000
 * Battlefield 2 (Gamespy v3) - Default server query port is 29900, Is Gamespy v3 but challenge is not required
@@ -49,9 +50,13 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Killing Floor (Unreal 2)
 * Left 4 Dead (A2S)
 * Left 4 Dead 2 (A2S)
+* Medal of Honor: Allied Assault (Gamespy v1)
+* Medal of Honor: Spearhead (Gamespy v1)
 * Medal of Honor Warfighter (Custom) - Default server query port is 25200, protocol is same as Battlefield 3's protocol
 * Minecraft (Gamespy v4) - Requires Minecraft 1.8+ server.properties must have enable-query=true & query.port=25565 (or some open port). See: https://github.com/xPaw/PHP-Minecraft-Query
 * Minecraft (Minequery) - Requires [Minequery plugin](https://github.com/vexsoftware/minequery/downloads). See also [plugin info](http://forums.bukkit.org/threads/dev-minequery-1-5-a-query-server-that-responds-with-server-info-1185.1358/)
+* Multi Theft Auto (ASE)
+* Soldat (ASE)
 * Natural Selection (A2S)
 * Natural Selection 2 (A2S) - Server query port is server port+1
 * Quake 2 (Quake 2)
@@ -63,6 +68,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Soldier of Fortune 2 (Quake 3)
 * Team Fortress Classic (A2S)
 * Team Fortress 2 (A2S)
+* Teeworlds (Custom)
 * Unreal Tournament (Gamespy v1)
 * Unreal Tournament 3 (Gamespy v3) - Default port 6500
 * Unreal Tournament 2004 (Unreal v2) - Server query port is server port+10

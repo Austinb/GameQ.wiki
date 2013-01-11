@@ -56,7 +56,6 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Minecraft (Gamespy v4) - Requires Minecraft 1.8+ server.properties must have enable-query=true & query.port=25565 (or some open port). See: https://github.com/xPaw/PHP-Minecraft-Query
 * Minecraft (Minequery) - Requires [Minequery plugin](https://github.com/vexsoftware/minequery/downloads). See also [plugin info](http://forums.bukkit.org/threads/dev-minequery-1-5-a-query-server-that-responds-with-server-info-1185.1358/)
 * Multi Theft Auto (ASE)
-* Soldat (ASE)
 * Natural Selection (A2S)
 * Natural Selection 2 (A2S) - Server query port is server port+1
 * Quake 2 (Quake 2)
@@ -65,6 +64,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Red Orchestra: Ostfront 41-45 (Gamespy v1) - Server query port is server port+10
 * Return to Castle Wolfenstein (Quake 3)
 * San Andreas Multiplayer (Custom) - Player information will not be returned if count is over 256. [Info](http://wiki.sa-mp.com/wiki/Query_Mechanism#Limitations)
+* Soldat (ASE)
 * Soldier of Fortune 2 (Quake 3)
 * Team Fortress Classic (A2S)
 * Team Fortress 2 (A2S)

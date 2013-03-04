@@ -2,7 +2,7 @@
 When adding a server to be queried you must provide at least 2 points of information: 
 
 * type - The type of game server. For a list of types see /examples/list.php or /gameq/protocols/*.php
-* host - The ip:port of the server. (Port is optional and if omitted the default port for the server will be used)
+* host - The ip:port of the server. Port is optional and if omitted the default port for the server will be used.  Valid host values: some.hostname.tld:27015, 127.0.0.1:27015, [::1]:27015. Note IPv6 host addresses must be included in square brackets. 
 
 Optional information:
 
@@ -13,7 +13,8 @@ Optional information:
 * debug - Default: FALSE. When TRUE the program will exception out if there is an error with any of the servers being queried. When FALSE any server specific exceptions are ignored and that server is assumed to be offline and returned as such.
 
 ### Advanced Settings
-* stream_timeout - Default: 400000 (microseconds).  This setting affects how long the stream_select() (see: http://php.net/manual/en/function.stream-select.php) waits to listen for response data before allowing the script to continue.  Decreasing this value increases the amount of CPU usage.
+* stream_timeout - Default: 400000 (microseconds).  This setting affects how long the stream_select() (see: http://php.net/manual/en/function.stream-select.php) waits to listen for response data before allowing the script to continue.  Decreasing this value can speed up large lists but increases the amount of CPU usage the script uses.
+* write_wait - Default: 500 (microseconds).  This setting affects how long the script will pause between writing packets to the server sockets.  Lowering this value increases speed but also cpu usage.  Setting this value very low (i.e. 0) can help with speeds of very large query lists.
 
 ### Available Filters
 * normalise - Normalize all of the common data across game servers.  For example this filter will always return keys such as gq_online, gq_address, gq_hostname, etc...

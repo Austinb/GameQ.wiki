@@ -68,8 +68,8 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Soldier of Fortune 2 (Quake 3)
 * Team Fortress Classic (A2S)
 * Team Fortress 2 (A2S)
-* Terraria (Tshock) - Server query port = game_port + 101 
 * Teeworlds (Custom)
+* Terraria (Tshock) - Server query port = game_port + 101
 * Unreal Tournament (Gamespy v1)
 * Unreal Tournament 3 (Gamespy v3) - Default port 6500
 * Unreal Tournament 2004 (Unreal v2) - Server query port is server port+10

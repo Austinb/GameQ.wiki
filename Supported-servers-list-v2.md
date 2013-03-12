@@ -68,6 +68,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Soldier of Fortune 2 (Quake 3)
 * Team Fortress Classic (A2S)
 * Team Fortress 2 (A2S)
+* Terraria (Tshock) - Server query port = game_port + 101 
 * Teeworlds (Custom)
 * Unreal Tournament (Gamespy v1)
 * Unreal Tournament 3 (Gamespy v3) - Default port 6500
@@ -131,6 +132,7 @@ List of servers looking to support
     * Gamespy vX - Specific Version of the GameSpy Query Protocol (Note: v3 seems to be the same as v4)
     * Minequery - [Minequery plugin](https://github.com/vexsoftware/minequery/downloads)
     * Quake X - Specific version of the Quake Query Protocol
+    * Tshock - [Tshock plugin](https://tshock.atlassian.net/wiki/display/TSHOCKPLUGINS/Home)
     * Unreal X - Specific version of the Unreal Query Protocol
 
 

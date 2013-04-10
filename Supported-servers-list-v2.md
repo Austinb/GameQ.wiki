@@ -70,6 +70,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Team Fortress 2 (A2S)
 * Teeworlds (Custom)
 * Terraria (Tshock) - Server query port = game_port + 101
+* Tribes 2 (Custom)
 * Unreal Tournament (Gamespy v1)
 * Unreal Tournament 3 (Gamespy v3) - Default port 6500
 * Unreal Tournament 2004 (Unreal v2) - Server query port is server port+10
@@ -109,7 +110,6 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Star Wars: Republic Commando
 * Tom Clancy's Rainbow Six 3: Ravenshield (Unknown)
 * Tribes (Custom)
-* Tribes 2 (Custom)
 * Tribes: Vengeance (Gamespy v2)
 
 ## Pending Voice Servers

@@ -48,6 +48,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Half Life 2: Deathmatch (A2S)
 * Homefront (A2S)
 * Insurgency (A2S) - Compressed Response(s): Rules
+* Just Cause 2 Multiplayer (A2S) - No map available due to server response
 * Killing Floor (Unreal 2)
 * Left 4 Dead (A2S)
 * Left 4 Dead 2 (A2S)

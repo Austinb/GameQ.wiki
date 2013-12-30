@@ -72,6 +72,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * San Andreas Multiplayer (Custom) - Player information will not be returned if count is over 256. [Info](http://wiki.sa-mp.com/wiki/Query_Mechanism#Limitations)
 * Soldat (ASE)
 * Soldier of Fortune 2 (Quake 3)
+* Starbound (A2S) - Appears it may use old challenge request, still testing.  No player or rule information available currently.
 * Team Fortress Classic (A2S)
 * Team Fortress 2 (A2S)
 * Teeworlds (Custom)

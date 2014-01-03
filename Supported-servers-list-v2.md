@@ -93,6 +93,7 @@ All servers listed here should be working with the latest versions. If not pleas
 
 List format: Voice Server Name (Protocol(1)) - Relevant notes or information
 
+* Mumble (Custom) - Default query port is 27800
 * Teamspeak 2 (Custom)
 * Teamspeak 3 (Custom)
 * Ventrilo (Custom) - Version 3.0.3+

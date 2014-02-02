@@ -68,7 +68,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Red Orchestra: Ostfront 41-45 (Gamespy v1) - Server query port is server port+10
 * Red Orchestra 2 (A2S) - Server query port is 27015
 * Return to Castle Wolfenstein (Quake 3)
-* Rust (A2S)
+* Rust (A2S) - Server query port is server port+1
 * San Andreas Multiplayer (Custom) - Player information will not be returned if count is over 256. [Info](http://wiki.sa-mp.com/wiki/Query_Mechanism#Limitations)
 * Soldat (ASE)
 * Soldier of Fortune 2 (Quake 3)

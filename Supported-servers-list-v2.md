@@ -32,7 +32,6 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Counter-Strike: Source (A2S) 
 * Crysis (Gamespy v3)
 * Crysis 2 (Gamespy v3)
-* Crysis Warhead (Gamespy v3)
 * Crysis Wars (Gamespy v3)
 * DayZ Standalone (A2S) - Standalone version of Armed Assault 2: DayZ Mod
 * Day of Defeat (A2S)

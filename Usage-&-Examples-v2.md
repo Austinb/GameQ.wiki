@@ -9,8 +9,8 @@ Optional information:
 * id - This is a unique string that gives you the ability to pull out the server information directly from the result set without having to iterate.  If this is omitted the information passed in 'host' will be used. 
 * options - This is an array of key, value pairs that define specific options for that specific server.
 Available options:
-** client_connect_port - Allows overriding of the port used for connecting to the game server by clients.  Useful for servers with non-standard port setups.  This only affects the gq_joinlink return key. 
-** master_server_port - Allows overriding of the default master port in Teamspeak 3
+&nbsp;&nbsp;&nbsp;* client_connect_port - Allows overriding of the port used for connecting to the game server by clients.  Useful for servers with non-standard port setups.  This only affects the gq_joinlink return key. 
+&nbsp;&nbsp;&nbsp;* master_server_port - Allows overriding of the default master port in Teamspeak 3
 
 ### General Settings
 * timeout - Default: 3 (seconds). Amount of time a server has to respond to a query before assuming the server is offline.

@@ -4,9 +4,10 @@ All games listed here should be working with the latest versions.  If not please
 
 List format: Game Name (Protocol(1)) - Relevant notes or information
 
+* 7 Days to Die (A2S) - Server query port is server port + 1
 * Age of Chivalry (A2S)
 * Alien Swarm (A2S)
-* America's Army (Gamespy v2) - Server query port is server port+1
+* America's Army (Gamespy v2) - Server query port is server port + 1
 * America's Army 3 (A2S) - Default server query port is 27020, (Pre 3.2 = 39300)
 * Armed Assault (Gamespy v2)
 * Armed Assault 2 (Gamespy v2)

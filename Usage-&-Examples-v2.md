@@ -2,7 +2,7 @@
 When adding a server to be queried you must provide at least 2 points of information: 
 
 * type - The type of game server. For a list of types see /examples/list.php or /gameq/protocols/*.php
-* host - The ip:port of the server. Port is optional and if omitted the default port for the server will be used.  Valid host values: some.hostname.tld:27015, 127.0.0.1:27015, [::1]:27015. Note IPv6 host addresses must be included in square brackets. 
+* host - The ip:port of the server. Port is the query port and is optional. If omitted the default port for the server will be used.  Valid host values: some.hostname.tld:27015, 127.0.0.1:27015, [::1]:27015. Note IPv6 host addresses must be included in square brackets. 
 
 Optional information:
 

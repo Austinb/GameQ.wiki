@@ -13,6 +13,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Armed Assault 2 (Gamespy v2)
 * Armed Assault 2: Operation Arrowhead (Gamespy v2)
 * Armed Assault 2: DayZ Mod (Gamespy v2)
+* Armed Assault 3 (Source) Server query port is server port+1
 * Brink (A2S) - Server query port is server port+1
 * Battlefield 1942 (Gamespy v1) - Default server query port is 23000
 * Battlefield 2 (Gamespy v3) - Default server query port is 29900, Is Gamespy v3 but challenge is not required

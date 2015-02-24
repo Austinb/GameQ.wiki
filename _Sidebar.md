@@ -9,9 +9,9 @@
 * Usage & Examples
 
 [Version 2](v2)
-* Common issues
-    - [GameQException with message length OOB](Issue-GameQException-with-message-length-OOB)
-    - [Socket open error creating socket to server](Issue-Socket-open-error-creating-socket-to-server)
+* FAQ & Common Issues
+    - [[Issue: Socket open error creating socket to server]]
+    - [[Issue: GameQException with message length OOB]]
 * [License](License)
-* [Supported servers](Supported-servers-list-v2)
+* [Supported Servers](Supported-servers-list-v2)
 * [Usage & Examples](Usage-&-Examples-v2)

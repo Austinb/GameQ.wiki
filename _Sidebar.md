@@ -2,6 +2,7 @@
 
 [Version 3](Version-3)
 * API Documentation
+* [How to contribute](How-to-contribute-v3)
 * [License](License)
 * Supported Servers
 * Usage & Examples

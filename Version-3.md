@@ -1,5 +1,5 @@
 ### Requirements
-* PHP 5.4.14+
+* PHP 5.4.14+ - [Tested](https://travis-ci.org/Austinb/GameQ) in PHP 5.4, 5.5, 5.6 & HHVM
 * Bzip2 - Used for A2S Compressed responses (http://www.php.net/manual/en/book.bzip2.php)
 
 ### Installation

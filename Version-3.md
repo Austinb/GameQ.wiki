@@ -20,4 +20,4 @@ require_once('/path/to/src/GameQ/Autoloader.php');
 ```
 The Autoloader.php file provides the same auto loading functionality as the composer install. 
 
-### Examples
+### Quick Example

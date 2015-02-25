@@ -14,8 +14,10 @@ This method assumes you already have composer [installed](https://getcomposer.or
 Update your packages with `composer update` or install with `composer install`.
 
 #### Standalone Library
-Download the [latest version](https://github.com/Austinb/GameQ/releases) of the library and unpack it into your project.  Add the following to your autoloader file. 
-
+Download the [latest version](https://github.com/Austinb/GameQ/releases) of the library and unpack it into your project.  Add the following to your bootstrap file:
 ```php
 require_once('/path/to/src/GameQ/Autoloader.php');
 ```
+The Autoloader.php file provides the same auto loading functionality as the composer install. 
+
+### Examples

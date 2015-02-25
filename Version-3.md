@@ -1,0 +1,25 @@
+### Requirements
+* PHP 5.4.14+
+* Bzip2 - Used for A2S Compressed responses (http://www.php.net/manual/en/book.bzip2.php)
+
+### Installation
+
+#### PHP Composer - https://getcomposer.org/
+This method assumes you already have composer [installed](https://getcomposer.org/doc/00-intro.md) and working properly. Add `austinb/gameq` as a requirement to composer.json by using `composer require austinb/gameq:3.*@stable` or by manually adding the following to the composer.json file:
+
+```javascript
+{
+    "require": {
+        "austinb/gameq": "3.*@stable"
+    }
+}
+```
+
+Update your packages with `composer update` or install with `composer install`.
+
+#### Standalone Library
+Download the [latest version](https://github.com/Austinb/GameQ/releases) of the library and unpack it into your project.  Add the following to your autoloader file. 
+
+```php
+require_once('/path/to/src/GameQ/Autoloader.php');
+```

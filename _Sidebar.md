@@ -1,5 +1,3 @@
-[How to contribute](How-to-contribute)
-
 [Donations & Support](Donations-&-Support)
 
 [Version 3](Version-3)
@@ -12,6 +10,7 @@
 * Common Issues
     - [[Issue: GameQException with message length OOB]]
     - [[Issue: Socket open error creating socket to server]]
+* [How to contribute v2](How-to-contribute-v2)
 * [License](License)
 * [Supported Servers](Supported-servers-list-v2)
 * [Usage & Examples](Usage-&-Examples-v2)

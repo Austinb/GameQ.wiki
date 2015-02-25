@@ -1,7 +1,7 @@
 **[Version 3](Version-3)**
 * API Documentation
 * [License](License)
-* Supported Servers
+* [Supported Servers](Supported-servers-list-v3)
 * Usage & Examples
 
 **[Version 2](Version-2)**

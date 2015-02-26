@@ -4,7 +4,7 @@
 
 ### Installation
 
-#### PHP Composer - https://getcomposer.org/
+#### Composer (recommended) - https://getcomposer.org/
 This method assumes you already have composer [installed](https://getcomposer.org/doc/00-intro.md) and working properly. Add `austinb/gameq` as a requirement to composer.json by using `composer require austinb/gameq:3.*@stable` or by manually adding the following to the *composer.json* file in the **require** section:
 
 ```javascript
@@ -18,6 +18,6 @@ Download the [latest version](https://github.com/Austinb/GameQ/releases) of the 
 ```php
 require_once('/path/to/src/GameQ/Autoloader.php');
 ```
-The Autoloader.php file provides the same auto loading functionality as the composer install. 
+The Autoloader.php file provides the same auto loading functionality as the Composer install. 
 
 ### Quick Example

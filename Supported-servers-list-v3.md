@@ -38,7 +38,7 @@ None yet
 
 ### Footnotes
 1. Protocol Types
-    * A2S - [Valve Source Engine](https://developer.valvesoftware.com/wiki/Server_queries) Based Games (AKA Source)
+    * A2S - [Valve Source Engine](https://developer.valvesoftware.com/wiki/Server_queries) Based Games (AKA Source).  This also includes [Steamworks](http://www.steampowered.com/steamworks/)
     * ASE - All-seeing Eye
     * Custom - Uses a custom query protocol for the specific game only.
     * Gamespy vX - Specific Version of the GameSpy Query Protocol

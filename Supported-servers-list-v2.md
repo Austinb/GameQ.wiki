@@ -29,6 +29,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Call of Duty: Modern Warfare 3 (A2S) - Note about Ports: The client connect and query ports can be the same or not. The query port can be changed via the server's command line. 
 * Call of Duty: United Offensive (Quake 3)
 * Call of Duty: World at War (Quake 3)
+* Counter-Strike 1.5 (A2S)
 * Counter-Strike 1.6 (A2S)
 * Counter-Strike: Condition Zero (A2S)
 * Counter-Strike: Source (A2S) 
@@ -78,6 +79,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Team Fortress 2 (A2S)
 * Teeworlds (Custom)
 * Terraria (Tshock) - Server query port = game_port + 101
+* The Ship (A2S)
 * Tribes 2 (Custom)
 * Unreal Tournament (Gamespy v1)
 * Unreal Tournament 3 (Gamespy v3) - Default port 6500

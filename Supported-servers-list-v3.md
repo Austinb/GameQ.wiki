@@ -1,4 +1,3 @@
-# GameQ Supported Servers List Version 2
 ## Supported Game Servers
 List format: Game Name (Protocol(1)) - Relevant notes or information
 

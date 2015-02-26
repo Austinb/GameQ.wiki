@@ -1,0 +1,50 @@
+# GameQ Supported Servers List Version 2
+## Supported Game Servers
+List format: Game Name (Protocol(1)) - Relevant notes or information
+
+* America's Army 3 (A2S) Version 3.2+ - Default server query port is 27020
+* Armed Assault 2: Operation Arrowhead (A2S)
+* Armed Assault 2: DayZ Mod (A2S)
+* Armed Assault 3 (A2S) Server query port is server port+1
+* Counter-Strike 1.5 (A2S)
+* Counter-Strike 1.6 (A2S)
+* Counter-Strike: Condition Zero (A2S)
+* Counter-Strike: Source (A2S) 
+* DayZ Standalone (A2S) - Standalone version of Armed Assault 2: DayZ Mod
+* Day of Defeat (A2S)
+* Day of Defeat: Source (A2S)
+* Garry's Mod (A2S)
+* Half Life Deathmatch (A2S)
+* Half Life 2: Deathmatch (A2S)
+* Left 4 Dead (A2S)
+* Left 4 Dead 2 (A2S)
+* Minecraft (Gamespy v4) - Requires Minecraft 1.8+ server.properties must have enable-query=true & query.port=25565 (or some open port). [Reference](https://github.com/xPaw/PHP-Minecraft-Query)
+* Multi Theft Auto (ASE)
+* Natural Selection (A2S)
+* Natural Selection 2 (A2S) - Server query port is server port+1
+* Red Orchestra 2 (A2S) - Server query port is 27015
+* Rust (A2S) - Server query port is server port+1
+* Soldat (ASE)
+* Starmade (Custom)
+* The Ship (A2S)
+* Team Fortress Classic (A2S)
+* Team Fortress 2 (A2S)
+* Zombie Master (A2S)
+* Zombie Panic: Source (A2S)
+
+## Supported Voice Servers
+None yet
+
+## Unsupported Game & Voice Servers
+
+### Footnotes
+1. Protocol Types
+    * A2S - [Valve Source Engine](https://developer.valvesoftware.com/wiki/Server_queries) Based Games (AKA Source)
+    * ASE - All-seeing Eye
+    * Custom - Uses a custom query protocol for the specific game only.
+    * Gamespy vX - Specific Version of the GameSpy Query Protocol
+    * Quake X - Specific version of the Quake Query Protocol
+    * Tshock - [Tshock plugin](https://tshock.atlassian.net/wiki/display/TSHOCKPLUGINS/Home)
+    * Unreal X - Specific version of the Unreal Query Protocol
+
+

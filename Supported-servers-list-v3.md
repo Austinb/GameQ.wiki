@@ -31,6 +31,8 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Zombie Master (A2S)
 * Zombie Panic: Source (A2S)
 
+Don't see your game on the list?  Many games from GameQ [v2](Supported-servers-list-v2) were not ported to version 3 in the initial build.  If you wish you have a game added back please open up a [new issue](https://github.com/Austinb/GameQ/issues/new).  If you want to request multiple games please open a new issue for each game request. 
+
 ## Supported Voice Servers
 None yet
 

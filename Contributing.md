@@ -12,9 +12,10 @@ Contributions are **welcome** and will be fully **credited**.
 
 ## Coding Standard
 
-- We use the **[PSR-2 Coding Standard](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-2-coding-style-guide.md)**
+- The **[PSR-2 Coding Standard](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-2-coding-style-guide.md)** is to be used for all code. 
+- **[PHPMD](http://phpmd.org/)** is used to help keep the code clean but exceptions can exist. 
 
-- Use the following commands to test your code before submitting it:
+- Use the following commands to check your code before committing it:
 
 ```sh
 $ vendor/bin/phpcs src tests --extensions=php --ignore=bootstrap --report=checkstyle --report-file=build/logs/checkstyle.xml --standard=build/config/phpcs.xml -v
@@ -31,7 +32,7 @@ $ vendor/bin/phpmd src,tests xml build/config/phpmd.xml
 $ vendor/bin/phpunit
 ```
 
-Both coding standard and tests are validated by [Travis CI](.travis.yml).
+The coding standard, mess detection and tests are validated by [Travis CI](.travis.yml).
 
-# Requests
+# Can't Contribute?
 If you do not feel comfortable writing your own changes feel free open up a [[new issue|https://github.com/Austinb/GameQ/issues/new]] for to add a game or feature.

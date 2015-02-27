@@ -2,12 +2,14 @@
 List format: Game Name (Protocol(1)) - Relevant notes or information
 
 * America's Army 3 (A2S) Version 3.2+ - Default server query port is 27020
+* America's Army: Proving Grounds (A2S)
 * Armed Assault 2: Operation Arrowhead (A2S)
 * Armed Assault 2: DayZ Mod (A2S)
 * Armed Assault 3 (A2S) Server query port is server port+1
 * Counter-Strike 1.5 (A2S)
 * Counter-Strike 1.6 (A2S)
 * Counter-Strike: Condition Zero (A2S)
+* Counter-Strike: Global Offensive (A2S) 
 * Counter-Strike: Source (A2S) 
 * DayZ Standalone (A2S) - Standalone version of Armed Assault 2: DayZ Mod
 * Day of Defeat (A2S)
@@ -18,12 +20,10 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Left 4 Dead (A2S)
 * Left 4 Dead 2 (A2S)
 * Minecraft (Gamespy v4) - Requires Minecraft 1.8+ [Reference](https://github.com/xPaw/PHP-Minecraft-Query) Requires settings: *enable-query=true* *query.port=25565*
-* Multi Theft Auto (ASE)
 * Natural Selection (A2S)
 * Natural Selection 2 (A2S) - Server query port is server port+1
 * Red Orchestra 2 (A2S) - Server query port is 27015
 * Rust (A2S) - Server query port is server port+1
-* Soldat (ASE)
 * Starmade (Custom)
 * The Ship (A2S)
 * Team Fortress Classic (A2S)

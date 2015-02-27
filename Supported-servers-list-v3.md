@@ -15,23 +15,18 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Day of Defeat (A2S)
 * Day of Defeat: Source (A2S)
 * Garry's Mod (A2S)
-* Half Life Deathmatch (A2S)
 * Half Life 2: Deathmatch (A2S)
 * Left 4 Dead (A2S)
 * Left 4 Dead 2 (A2S)
 * Minecraft (Gamespy v4) - Requires Minecraft 1.8+ [Reference](https://github.com/xPaw/PHP-Minecraft-Query). Requires server settings: *enable-query=true* & *query.port=25565*
-* Natural Selection (A2S)
 * Natural Selection 2 (A2S) - Server query port is server port+1
 * Red Orchestra 2 (A2S) - Server query port is 27015
 * Rust (A2S) - Server query port is server port+1
 * Starmade (Custom)
 * The Ship (A2S)
-* Team Fortress Classic (A2S)
 * Team Fortress 2 (A2S)
-* Zombie Master (A2S)
-* Zombie Panic: Source (A2S)
 
-Don't see your game on the list?  Many games from GameQ [v2](Supported-servers-list-v2) were not ported to version 3 in the initial build.  If you wish you have a game added back please open up a [new issue](https://github.com/Austinb/GameQ/issues/new).  If you want to request multiple games please open a new issue for each game request. 
+Don't see your game on the list?  Many games from GameQ [v2](Supported-servers-list-v2) were not ported to version 3 during the initial rebuild.  If you wish you have a game added back please open up a [new issue](https://github.com/Austinb/GameQ/issues/new).  If you want to request multiple games please open a new issue for each game request. 
 
 ## Supported Voice Servers
 None yet

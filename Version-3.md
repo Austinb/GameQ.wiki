@@ -20,4 +20,13 @@ require_once('/path/to/src/GameQ/Autoloader.php');
 ```
 The Autoloader.php file provides the same auto loading functionality as the Composer install. 
 
-### Quick Example
+### Example
+```php
+$GameQ = new \GameQ\GameQ();
+$GameQ->addServer([
+    'type' => 'css',
+    'host' => '127.0.0.1:27015',
+]);
+$results = $GameQ->process();
+```
+Need more?  See [Usage & Examples](https://github.com/Austinb/GameQ/wiki/Usage-&-Examples-v3).

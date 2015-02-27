@@ -1,8 +1,9 @@
 **[Version 3](Version-3)**
 * API Documentation
+* [Configuration](Configuration v3)
+* [Examples](Examples v3)
 * [License](License)
 * [Supported Servers](Supported-servers-list-v3)
-* [Usage & Examples](Usage-&-Examples-v3)
 
 **[Version 2](Version-2)**
 * Common Issues

@@ -12,6 +12,6 @@
 * [Supported Servers](Supported-servers-list-v2)
 * [Usage & Examples](Usage-&-Examples-v2)
 
-**[Donations & Support](Donations-&-Support)**
+**[Contributing](Contributing)**
 
-**[How to contribute](How-to-contribute)**
+**[Donations & Support](Donations-&-Support)**

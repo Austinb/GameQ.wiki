@@ -33,4 +33,5 @@ $ vendor/bin/phpunit
 
 Both coding standard and tests are validated by [Travis CI](.travis.yml).
 
+# Requests
 If you do not feel comfortable writing your own changes feel free open up a [[new issue|https://github.com/Austinb/GameQ/issues/new]] for to add a game or feature.

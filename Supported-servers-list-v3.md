@@ -18,7 +18,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Half Life 2: Deathmatch (A2S)
 * Left 4 Dead (A2S)
 * Left 4 Dead 2 (A2S)
-* Minecraft (Gamespy v4) - Requires Minecraft 1.8+ [Reference](https://github.com/xPaw/PHP-Minecraft-Query). Requires server settings: *enable-query=true* & *query.port=25565*
+* Minecraft (Gamespy v3) - Requires Minecraft 1.8+ [Reference](https://github.com/xPaw/PHP-Minecraft-Query). Requires server settings: *enable-query=true* & *query.port=25565*
 * Multi Theft Auto (ASE)
 * Natural Selection 2 (A2S) - Server query port is server port+1
 * Red Orchestra 2 (A2S) - Server query port is 27015
@@ -27,7 +27,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * The Ship (A2S)
 * Team Fortress 2 (A2S)
 
-Don't see your game on the list?  Many games from GameQ [v2](Supported-servers-list-v2) were not ported to version 3 during the initial rebuild.  If you wish you have a game added back please open up a [new issue](https://github.com/Austinb/GameQ/issues/new).  If you want to request multiple games please open a new issue for each game request. 
+Don't see your game on the list?  Many games from GameQ [v2](Supported-servers-list-v2) were not ported to version 3 during the initial rebuild.  If you wish you have a game added back please open up a [new issue](https://github.com/Austinb/GameQ/issues/new).  If you want to request multiple games please open a new issue for each game request. Better yet build the class and tests yourself and submit a pull request.  More information available in the **[Contributing](Contributing)** section. 
 
 ## Supported Voice Servers
 None yet

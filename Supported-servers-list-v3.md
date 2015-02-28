@@ -30,9 +30,9 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 Don't see your game on the list?  Many games from GameQ [v2](Supported-servers-list-v2) were not ported to version 3 during the initial rebuild.  If you wish you have a game added back please open up a [new issue](https://github.com/Austinb/GameQ/issues/new).  If you want to request multiple games please open a new issue for each game request. Better yet build the class and tests yourself and submit a pull request.  More information available in the **[Contributing](Contributing)** section. 
 
 ## Supported Voice Servers
-None yet
+List format: Game Name (Protocol(1)) - Relevant notes or information
 
-## Unsupported Game & Voice Servers
+* Mumble (Custom) - Default query port is 27800
 
 ### Footnotes
 1. Protocol Types

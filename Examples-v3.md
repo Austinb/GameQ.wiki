@@ -1,5 +1,5 @@
 ## GameQ Examples
-Here is a simple example to get you off the ground
+Here is a simple example to get you off the ground.  Note that the port used is the client connect port not the server query port.
 ```php
 // Define the servers you wish you query
 $servers = [
@@ -15,6 +15,23 @@ $GameQ->setOption('timeout', 5); // seconds
 
 $results = $GameQ->process();
 print_r($results);
+```
+
+### Different client and query ports
+Many games such as Source use the same port for both the client and the server query.  For games that do not GameQ tries to determine the query port based on known offsets for the game.  In some cases the server can define the specific query port in which case GameQ has no idea how to find it.  For cases like these you will need to specify the query port within the server information. 
+
+
+```php
+$GameQ = new \GameQ\GameQ();
+$GameQ->addServer([
+    'type'    => 'ut3',
+    'host'    => '127.0.0.1:6500',
+    'options' => [
+        'query_port' => 6502,
+    ],
+]);
+
+...
 ```
 
 ### Loading servers from a file or set of files
@@ -52,6 +69,6 @@ $GameQ->addServer([
     ],
 ]);
 
-$results = $GameQ->process();
+...
 ```
 

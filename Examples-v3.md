@@ -56,6 +56,21 @@ $GameQ->addServersFromFiles($files);
 ...
 ```
 
+The format for the JSON file is the same as a normal addServers() call.
+```js
+[
+  {
+    "type": "cs16",
+    "host": "127.0.0.1:27015"
+  },
+  {
+    "type": "css",
+    "host": "127.0.0.1:27016"
+  }
+]
+```
+If you need help making a JSON file you can use PHP's *json_encode()* function on an array of servers and then save that to a file.
+
 ### Teamspeak 2 & 3
 For Teamspeak versions 2 and 3 the **query_port** server option is **required** due to how Teamspeak operates. Note the ports used are the defaults and your server may have different ports. 
 

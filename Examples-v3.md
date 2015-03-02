@@ -62,7 +62,7 @@ $GameQ->addServersFromFiles($files);
 ...
 ```
 
-The format for the JSON file is the same as a normal addServers() call.
+The format for the JSON file is the same as a the addServers() method.
 ```js
 [
   {

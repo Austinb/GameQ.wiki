@@ -18,7 +18,7 @@ print_r($results);
 ```
 
 ### Different client and query ports
-Many games such as Source use the same port for both the client and the server query.  For games that do not GameQ tries to determine the query port based on known offsets for the game.  In some cases the server can define the specific query port in which case GameQ has no idea how to find it.  For cases like these you will need to specify the query port within the server information. 
+Many games such as Source use the same port for both the client and the server query.  For games that do not GameQ tries to determine the query port based on known offsets for the game.  In some cases the server can define the specific query port in which case GameQ has no idea how to find it.  For cases like these you will need to specify the **query_port** within the server information. 
 
 
 ```php

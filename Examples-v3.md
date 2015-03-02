@@ -1,4 +1,4 @@
-## GameQ Examples
+## GameQ v3 Examples
 Here is a simple example to get you off the ground.  Note that the port used is the client connect port not the server query port.
 ```php
 // Define the servers you wish you query

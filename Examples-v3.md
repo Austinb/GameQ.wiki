@@ -5,7 +5,7 @@
 * [Teamspeak 2 & 3](#teamspeak-2--3)
 
 ### Simple
-Here is a simple example to get you off the ground.  Note that the port used is the client connect port not the server query port.  A server port is always required. 
+Here is a simple example to get you off the ground.  Note that the port used is the client connect port not the server query port.  A port is always required as part of the **host** key. 
 ```php
 // Define the servers you wish you query
 $servers = [

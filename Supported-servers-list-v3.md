@@ -35,6 +35,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Mumble (Custom) - Default query port is 27800
 * Teamspeak 2 (Custom) - Default query (master) port is 51234
 * Teamspeak 3 (Custom) - Default query (master) port is 10011
+* Ventrilo (Custom) - Version 3.0.3+
 
 ### Footnotes
 1. Protocol Types

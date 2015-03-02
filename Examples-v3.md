@@ -1,4 +1,10 @@
 ## GameQ v3 Examples
+* [Simple Example](#simple)
+* [Different client and query ports](#different-client-and-query-ports)
+* [Loading servers from a file or set of files](#loading-servers-from-a-file-or-set-of-files)
+* [Teamspeak 2 & 3](#teamspeak-2--3)
+
+### Simple
 Here is a simple example to get you off the ground.  Note that the port used is the client connect port not the server query port.
 ```php
 // Define the servers you wish you query

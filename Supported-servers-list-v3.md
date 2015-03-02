@@ -27,12 +27,14 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * The Ship (A2S)
 * Team Fortress 2 (A2S)
 
-Don't see your game on the list?  Many games from GameQ [v2](Supported-servers-list-v2) were not ported to version 3 during the initial rebuild.  If you wish you have a game added back please open up a [new issue](https://github.com/Austinb/GameQ/issues/new).  If you want to request multiple games please open a new issue for each game request. Better yet build the class and tests yourself and submit a pull request.  More information available in the **[Contributing](Contributing)** section. 
+Don't see your game on the list?  Many games from GameQ [v2](Supported-servers-list-v2) were not ported to version 3 during the initial rebuild.  If you wish you have a game added back please open up a [new issue](https://github.com/Austinb/GameQ/issues/new).  If you want to request multiple games please open a new issue for each game request. Better yet build the class and tests yourself and submit a pull request.  More information available in the [contributing](Contributing) section. 
 
 ## Supported Voice Servers
 List format: Game Name (Protocol(1)) - Relevant notes or information
 
 * Mumble (Custom) - Default query port is 27800
+* Teamspeak 2 (Custom) - Default query (master) port is 51234
+* Teamspeak 3 (Custom) - Default query (master) port is 10011
 
 ### Footnotes
 1. Protocol Types
@@ -41,7 +43,6 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
     * Custom - Uses a custom query protocol for the specific game only.
     * Gamespy vX - Specific Version of the GameSpy Query Protocol
     * Quake X - Specific version of the Quake Query Protocol
-    * Tshock - [Tshock plugin](https://tshock.atlassian.net/wiki/display/TSHOCKPLUGINS/Home)
     * Unreal X - Specific version of the Unreal Query Protocol
 
 

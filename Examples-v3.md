@@ -35,9 +35,9 @@ $GameQ->addServer([
 ```
 
 ### Loading servers from a file or set of files
-If your list of servers does not change often you can use a JSON based file to define your servers and have them loaded in to GameQ.  This only supports JSON currently.  Any file paths passed that are invalid, unreadable or are improperly formatted are automatically ignored.
+If your list of servers does not change often you can use a JSON based file to define your servers and have them loaded in to GameQ.  This only supports JSON currently.  Any file paths passed that are invalid, unreadable or are improperly formatted are ignored.
 ```php
-$GameQ = new \GameQ\GameQ(); // or $GameQ = \GameQ\GameQ::factory();
+$GameQ = new \GameQ\GameQ();
 $GameQ->addServersFromFiles('/path/to/your/servers.json');
 '''
 ```
@@ -51,13 +51,13 @@ $files = [
     ...
 ];
 
-$GameQ = new \GameQ\GameQ(); // or $GameQ = \GameQ\GameQ::factory();
+$GameQ = new \GameQ\GameQ();
 $GameQ->addServersFromFiles($files);
 ...
 ```
 
 ### Teamspeak 2 & 3
-For Teamspeak versions 2 and 3 the query_port server option is required due to how Teamspeak operates. Note the ports used are the defaults and your server may have different ports. 
+For Teamspeak versions 2 and 3 the query_port server option is **required** due to how Teamspeak operates. Note the ports used are the defaults and your server may have different ports. 
 
 ```php
 $GameQ = new \GameQ\GameQ();

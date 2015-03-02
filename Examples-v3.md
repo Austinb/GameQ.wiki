@@ -57,7 +57,7 @@ $GameQ->addServersFromFiles($files);
 ```
 
 ### Teamspeak 2 & 3
-For Teamspeak versions 2 and 3 the query_port server option is **required** due to how Teamspeak operates. Note the ports used are the defaults and your server may have different ports. 
+For Teamspeak versions 2 and 3 the **query_port** server option is **required** due to how Teamspeak operates. Note the ports used are the defaults and your server may have different ports. 
 
 ```php
 $GameQ = new \GameQ\GameQ();

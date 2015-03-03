@@ -30,3 +30,6 @@ $GameQ->addServer([
 $results = $GameQ->process();
 ```
 Need more?  See [Examples](Examples-v3).
+
+### Character encoding
+GameQ v3 returns all values encoded in UTF-8 to provide uniformity across all different protocols.  Keep this in mind when reading values from Gamespy for example. 

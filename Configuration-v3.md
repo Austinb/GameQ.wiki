@@ -7,7 +7,7 @@ Settings available when adding a server (i.e. *\GameQ\GameQ::addServer()*), item
 * **host** - The ip:port of the server. Port is the server's client port and is **required**. Valid host values: some.hostname.tld:27015, 127.0.0.1:27015, [::1]:27015. Note that IPv6 host addresses must be included in square brackets. 
 * *id* - This is a unique string that gives you the ability to pull out the server information directly from the result set without having to iterate.  If this is omitted the information passed in *host* will be used.
 * *options* - This is an array of key => value pairs that define specific options for that specific server.
-    - *query_port* - Sets the query port to be used instead of the calculated query port.  Useful if the query port is custom.  Required when querying Teamspeak 2 & 3 servers.
+    - *query_port* - Sets the query port to be used instead of the calculated query port.  Useful if the query port is configurable by the server.  Required when querying Teamspeak 2 & 3 servers.
 
 ### GameQ Options
 These options are set using the *\GameQ\GameQ::setOption()* method and are applied to all servers within that instance of GameQ.

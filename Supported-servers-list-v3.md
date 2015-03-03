@@ -6,6 +6,8 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Armed Assault 2: Operation Arrowhead (A2S)
 * Armed Assault 2: DayZ Mod (A2S)
 * Armed Assault 3 (A2S) Server query port is server port+1
+* Battlefield 3 (Custom) - Server default query port is client connect port + 22000
+* Battlefield 4 (Custom) - Server default query port is client connect port + 22000
 * Counter-Strike 1.5 (A2S)
 * Counter-Strike 1.6 (A2S)
 * Counter-Strike: Condition Zero (A2S)

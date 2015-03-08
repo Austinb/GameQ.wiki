@@ -13,13 +13,13 @@ Settings available when adding a server (i.e. *\GameQ\GameQ::addServer()*), item
 These options are set using the *\GameQ\GameQ::setOption()* method and are applied to all servers within that instance of GameQ.
 
 #### General Settings
-* *debug* - Default: *false*. When *true* an exception will thrown if there is an error with any of the servers being queried. When *false* any server specific exceptions are ignored and that server is assumed to be offline and returned as such.
-* *timeout* - Default: 3 (seconds). Amount of time a server has to respond to a query before assuming the server is offline.
+* *debug* - Default: *false*. When *true* an exception is thrown if there is an error with any of the servers being queried. When *false* any server specific exceptions are ignored and that server is assumed to be offline and returned as such.
+* *timeout* - Default: 3 (seconds). Amount of time a server has to respond to a connection or query before assuming the server is offline.
 
 #### Advanced Settings
 * *capture_packets_file* - Default: *null*.  This should be a path to a file where raw responses from server queries are saved.  This setting is used when building tests for protocol classes.  Probably shouldn't set this value unless you are building tests.
-* *stream_timeout* - Default: 200000 (microseconds).  This setting affects how long the **[stream_select()](http://php.net/manual/en/function.stream-select.php)** waits to listen for response data before allowing the script to continue.  Decreasing this value can speed up large lists but increases the amount of CPU usage the script uses.  This value should be larger than the server with the largest ping time otherwise you may not receive a query response.
-* *write_wait* - Default: 500 (microseconds).  This setting affects how long the script will pause between writing packets to the server sockets.  Lowering this value increases speed but also cpu usage.  Setting this value very low (i.e. 0) can help with the speed of processing a very large list of servers.
+* *stream_timeout* - Default: 200000 (microseconds).  This setting affects how long the **[stream_select()](http://php.net/manual/en/function.stream-select.php)** waits to listen for response data before allowing the script to continue.  Decreasing this value can speed up large lists but increases the amount of CPU usage the script uses.  This value should be larger than the server with the largest ping time otherwise you may not receive a query response for slower responding servers.
+* *write_wait* - Default: 500 (microseconds).  This setting affects how long the script will pause between writing packets to the server sockets.  Lowering this value increases speed but also cpu usage.  Setting this value very low (i.e. 0) can help with the speed of processing a large list of servers.
 
 ### GameQ Filters
 Filters are applied using the *\GameQ\GameQ::addFilter()* method and are applied to every server within that instance of GameQ.

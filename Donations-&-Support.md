@@ -2,4 +2,4 @@ GameQ is an Open Source project. I rely on my free time and the help of other co
 
 To donate please visit the [GameQ PayPal Donation Page](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=VAU2KADATP5PU) and give what you can. You donation is processed via PayPal so it is secure.
 
-If you are unable to donate any money but still wish to contribute please check out the [[How to Contribute]] section of the GameQ wiki. Coding support is just as important, if not more so, than monetary support. 
+If you are unable to donate any money but still wish to contribute please check out the [[Contributing]] section of the GameQ wiki. Coding support is just as important, if not more so, than monetary support. 

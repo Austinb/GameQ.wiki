@@ -18,6 +18,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Day of Defeat: Source (A2S)
 * Garry's Mod (A2S)
 * Half Life 2: Deathmatch (A2S)
+* Killing Floor (Unreal 2)
 * Left 4 Dead (A2S)
 * Left 4 Dead 2 (A2S)
 * Minecraft (Gamespy v3) - Requires Minecraft 1.8+ [Reference](https://github.com/xPaw/PHP-Minecraft-Query). Requires server settings: *enable-query=true* & *query.port=25565*

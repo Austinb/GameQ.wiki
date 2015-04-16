@@ -22,6 +22,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Battlefield 4 (Custom) - Server default query port is client connect port + 22000
 * Battlefield Bad Company 2 (Custom) - Default server query port is 48888
 * Battlefield Bad Company 2: Vietnam (Custom) - Default server query port is 48888
+* Battlefield Hardline (Custom) - Server default query port is client connect port + 22000
 * Battlefield Vietnam (Gamespy v2) - Default server query port is 23000
 * Call of Duty (Quake 3)
 * Call of Duty 2 (Quake 3)

@@ -3,6 +3,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 
 * America's Army 3 (A2S) Version 3.2+ - Default server query port is 27020
 * America's Army: Proving Grounds (A2S)
+* ARK: Survival Evolved (A2S)
 * Armed Assault 2: Operation Arrowhead (A2S)
 * Armed Assault 2: DayZ Mod (A2S)
 * Armed Assault 3 (A2S) Server query port is server port+1
@@ -20,6 +21,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Garry's Mod (A2S)
 * Half Life 2: Deathmatch (A2S)
 * Killing Floor (Unreal 2)
+* Killing Floor 2 (A2S)
 * Left 4 Dead (A2S)
 * Left 4 Dead 2 (A2S)
 * Minecraft (Gamespy v3) - Requires Minecraft 1.8+ [Reference](https://github.com/xPaw/PHP-Minecraft-Query). Requires server settings: *enable-query=true* & *query.port=25565*
@@ -27,6 +29,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Natural Selection 2 (A2S) - Server query port is server port+1
 * Red Orchestra 2 (A2S) - Server query port is 27015
 * Rust (A2S) - Server query port is server port+1
+* San Andreas Multiplayer (Custom) - Player information will not be returned if count is over 256. [Info](http://wiki.sa-mp.com/wiki/Query_Mechanism#Limitations)
 * Starmade (Custom)
 * The Ship (A2S)
 * Team Fortress 2 (A2S)

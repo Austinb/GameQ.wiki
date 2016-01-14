@@ -21,7 +21,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Garry's Mod (A2S)
 * Half Life 2: Deathmatch (A2S)
 * Killing Floor (Unreal 2)
-* Killing Floor 2 (A2S) - Server default query port is client connect port + 
+* Killing Floor 2 (A2S) - Server default query port is client connect port + 7777
 * Left 4 Dead (A2S)
 * Left 4 Dead 2 (A2S)
 * Minecraft (Gamespy v3) - Requires Minecraft 1.8+ [Reference](https://github.com/xPaw/PHP-Minecraft-Query). Requires server settings: *enable-query=true* & *query.port=25565*
@@ -34,7 +34,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * The Ship (A2S)
 * Team Fortress 2 (A2S)
 * Teeworlds (Custom)
-* Unreal Tournament (Gamespy v1)
+* Unreal Tournament (Gamespy v1) - Server query port is server port+1
 * Unreal Tournament 3 (Gamespy v3) - Default port 6500
 * Unreal Tournament 2004 (Unreal v2) - Server query port is server port+10
 

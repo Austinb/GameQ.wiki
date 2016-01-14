@@ -33,6 +33,10 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Starmade (Custom)
 * The Ship (A2S)
 * Team Fortress 2 (A2S)
+* Teeworlds (Custom)
+* Unreal Tournament (Gamespy v1)
+* Unreal Tournament 3 (Gamespy v3) - Default port 6500
+* Unreal Tournament 2004 (Unreal v2) - Server query port is server port+10
 
 Don't see your game on the list?  Many games from GameQ [v2](Supported-servers-list-v2) were not ported to version 3 during the initial rebuild.  If you wish you have a game added back please open up a [new issue](https://github.com/Austinb/GameQ/issues/new).  If you want to request multiple games please open a new issue for each game request. Better yet build the class and tests yourself and submit a pull request.  More information available in the [contributing](Contributing) section. 
 

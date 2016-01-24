@@ -30,7 +30,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Natural Selection 2 (A2S) - Server query port is server port+1
 * Quake 3 (Quake 3)
 * Red Orchestra 2 (A2S) - Server query port is 27015
-* Rust (A2S) - Server query port is server port+1
+* Rust (A2S)
 * San Andreas Multiplayer (Custom) - Player information will not be returned if count is over 256. [Info](http://wiki.sa-mp.com/wiki/Query_Mechanism#Limitations)
 * Soldat (ASE) - Server query port is server port+123
 * Starmade (Custom)
@@ -42,6 +42,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Unreal Tournament 3 (Gamespy v3) - Default port 6500
 * Unreal Tournament 2004 (Unreal v2) - Server query port is server port+10
 * Warsow (Quake 3)
+* Wurm Unlimited (A2S) - Server query port seems to be 27016 regardless of the client port
 
 Don't see your game on the list?  Many games from GameQ [v2](Supported-servers-list-v2) were not ported to version 3 during the initial rebuild.  If you wish you have a game added back please open up a [new issue](https://github.com/Austinb/GameQ/issues/new).  If you want to request multiple games please open a new issue for each game request. Better yet build the class and tests yourself and submit a pull request.  More information available in the [contributing](Contributing) section. 
 

@@ -19,6 +19,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Day of Defeat (A2S)
 * Day of Defeat: Source (A2S)
 * Garry's Mod (A2S)
+* GRAV Online (A2S)
 * Half Life 2: Deathmatch (A2S)
 * Killing Floor (Unreal 2)
 * Killing Floor 2 (A2S) - Server default query port is client connect port + 7777

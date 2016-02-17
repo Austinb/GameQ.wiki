@@ -10,6 +10,8 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Battlefield 3 (Custom) - Server default query port is client connect port + 22000
 * Battlefield 4 (Custom) - Server default query port is client connect port + 22000
 * Battlefield Hardline (Custom) - Server default query port is client connect port + 22000
+* Call of Duty 2 (Quake3)
+* Call of Duty 4 (Quake3)
 * Counter-Strike 1.5 (A2S)
 * Counter-Strike 1.6 (A2S)
 * Counter-Strike: Condition Zero (A2S)

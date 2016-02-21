@@ -48,7 +48,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Warsow (Quake 3)
 * Wurm Unlimited (A2S) - Server query port seems to be 27016 regardless of the client port
 
-Don't see your game on the list?  Many games from GameQ [v2](Supported-servers-list-v2) were not ported to version 3 during the initial rebuild.  If you wish you have a game added back please open up a [new issue](https://github.com/Austinb/GameQ/issues/new).  If you want to request multiple games please open a new issue for each game request. Better yet build the class and tests yourself and submit a pull request.  More information available in the [contributing](Contributing) section. 
+Don't see your game on the list?  Many games from GameQ [v2](Supported-servers-list-v2) were not ported to version 3.  If you wish you have a game added back please open up a [new issue](https://github.com/Austinb/GameQ/issues/new).  If you want to request multiple games please open a new issue for each game request. Better yet build the class and tests yourself and submit a pull request.  More information available in the [contributing](Contributing) section. 
 
 ## Supported Voice Servers
 List format: Game Name (Protocol(1)) - Relevant notes or information

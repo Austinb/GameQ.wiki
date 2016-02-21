@@ -25,4 +25,4 @@ These options are set using the *\GameQ\GameQ::setOption()* method and are appli
 Filters are applied using the *\GameQ\GameQ::addFilter()* method and are applied to every server within that instance of GameQ.
 #### Available Filters
 * *normalize* - Normalize all of the common data across game servers.  For example this filter will always return keys such as gq_online, gq_address, gq_hostname, etc...
-* *stripcolor* - Used to strip special characters in a player's name which changes the color of the text within the actual game. Mainly found in Quake and Unreal based games. When this filter is applied it returns the player's name without the color codes.
+* *stripcolors* - Used to strip special characters in a player's name which changes the color of the text within the actual game. Mainly found in Quake and Unreal based games. When this filter is applied it returns the player's name without the color codes.

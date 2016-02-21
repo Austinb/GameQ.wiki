@@ -1,4 +1,9 @@
 ## GameQ v3 Configuration
+* [Server Settings](#server-settings)
+* [Options](#options)
+* [General Settings](#general-settings)
+* [Advanced Settings](#advanced-settings)
+* [Filters](#filters)
 
 ### Server Settings
 Settings available when adding a server (i.e. *\GameQ\GameQ::addServer()*), items in **bold** are required.
@@ -9,7 +14,7 @@ Settings available when adding a server (i.e. *\GameQ\GameQ::addServer()*), item
 * *options* - This is an array of key => value pairs that define specific options for that specific server.
     - *query_port* - Sets the query port to be used instead of the calculated query port.  Useful if the query port is configurable by the server.  Required when querying Teamspeak 2 & 3 servers.
 
-### GameQ Options
+### Options
 These options are set using the *\GameQ\GameQ::setOption()* method and are applied to all servers within that instance of GameQ.
 
 #### General Settings
@@ -21,7 +26,7 @@ These options are set using the *\GameQ\GameQ::setOption()* method and are appli
 * *stream_timeout* - Default: 200000 (microseconds).  This setting affects how long the **[stream_select()](http://php.net/manual/en/function.stream-select.php)** waits to listen for response data before allowing the script to continue.  Decreasing this value can speed up large lists but increases the amount of CPU usage the script uses.  This value should be larger than the server with the largest ping time otherwise you may not receive a query response for slower responding servers.
 * *write_wait* - Default: 500 (microseconds).  This setting affects how long the script will pause between writing packets to the server sockets.  Lowering this value increases speed but also cpu usage.  Setting this value very low (i.e. 0) can help with the speed of processing a large list of servers.
 
-### GameQ Filters
+### Filters
 Filters are applied using the *\GameQ\GameQ::addFilter()* method and are applied to every server within that instance of GameQ.
 #### Available Filters
 * *normalize* - Normalize all of the common data across game servers.  For example this filter will always return keys such as gq_online, gq_address, gq_hostname, etc...

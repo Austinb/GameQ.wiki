@@ -1,5 +1,5 @@
 ### Project Status
-As of May 28, 2014 feature work on Version 2 has ceased. New game requests and pull requests are still welcome.  
+As of May 28, 2014 feature work on Version 2 has ceased. New pull requests are still welcome but any new game requests will only be added to version 3.  
 
 ### Requirements
 * PHP 5.2 (Recommended 5.3+)

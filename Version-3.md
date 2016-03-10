@@ -7,7 +7,7 @@
 
  	
 
-[http://php-eye.com/badge/Austinb/GameQ/tested.svg?branch=v3]
+[![Testing](http://php-eye.com/badges/austinb/gameq/tested.svg?branch=v3)]
 
 ### Requirements
 * PHP 5.4.14+ - [Tested](https://travis-ci.org/Austinb/GameQ) in PHP 5.4, 5.5, 5.6, 7.0 & [HHVM](http://hhvm.com/)

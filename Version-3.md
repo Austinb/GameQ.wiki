@@ -8,6 +8,7 @@
  	
 
 [![Testing](http://php-eye.com/badges/austinb/gameq/tested.svg?branch=v3)]
+[![Reference Status](https://www.versioneye.com/php/austinb:gameq/reference_badge.svg?style=flat)](https://www.versioneye.com/php/austinb:gameq/references)
 
 ### Requirements
 * PHP 5.4.14+ - [Tested](https://travis-ci.org/Austinb/GameQ) in PHP 5.4, 5.5, 5.6, 7.0 & [HHVM](http://hhvm.com/)

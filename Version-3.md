@@ -5,7 +5,7 @@
 [![Dependency Status](https://www.versioneye.com/php/austinb:gameq/badge?style=flat-square)](https://www.versioneye.com/php/austinb:gameq)
 [![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=VAU2KADATP5PU)
 
-[![Testing](http://php-eye.com/badge/austinb/gameq/tested.svg?branch=v3.x-dev)](http://php-eye.com/package/austinb/gameq)
+[![Testing](http://php-eye.com/badge/austinb/gameq/tested.svg?branch=v3.x-dev&style=flat-square)](http://php-eye.com/package/austinb/gameq)
 
 ### Requirements
 * PHP 5.4.14+ - [Tested](https://travis-ci.org/Austinb/GameQ) in PHP 5.4, 5.5, 5.6, 7.0 & [HHVM](http://hhvm.com/)

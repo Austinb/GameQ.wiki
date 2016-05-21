@@ -6,12 +6,13 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * ARK: Survival Evolved (A2S) - Server default query port is client connect port + 19238
 * Armed Assault 2: Operation Arrowhead (A2S)
 * Armed Assault 2: DayZ Mod (A2S)
-* Armed Assault 3 (A2S) Server query port is server port+1
+* Armed Assault 3 (A2S) - Server query port is server port+1
 * Battlefield 3 (Custom) - Server default query port is client connect port + 22000
 * Battlefield 4 (Custom) - Server default query port is client connect port + 22000
 * Battlefield Hardline (Custom) - Server default query port is client connect port + 22000
 * Call of Duty 2 (Quake3)
 * Call of Duty 4 (Quake3)
+* Call of Duty: Modern Warfare 3 (A2S) - Server default query port is client connect port + 2
 * Counter-Strike 1.5 (A2S)
 * Counter-Strike 1.6 (A2S)
 * Counter-Strike: Condition Zero (A2S)
@@ -20,6 +21,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * DayZ Standalone (A2S) - Standalone version of Armed Assault 2: DayZ Mod
 * Day of Defeat (A2S)
 * Day of Defeat: Source (A2S)
+* Fortress Forever (A2S)
 * Garry's Mod (A2S)
 * GRAV Online (A2S)
 * Half Life 2: Deathmatch (A2S)

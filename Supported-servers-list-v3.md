@@ -1,6 +1,7 @@
 ## Supported Game Servers
 List format: Game Name (Protocol(1)) - Relevant notes or information
 
+* 7 Days to Die (A2S) - Server query port is server port + 1
 * America's Army 3 (A2S) Version 3.2+ - Default server query port is 27020
 * America's Army: Proving Grounds (A2S)
 * ARK: Survival Evolved (A2S) - Server default query port is client connect port + 19238

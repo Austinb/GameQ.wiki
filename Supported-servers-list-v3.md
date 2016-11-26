@@ -36,7 +36,9 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Minecraft (Gamespy v3) - Requires Minecraft 1.8+ [Reference](https://github.com/xPaw/PHP-Minecraft-Query). Requires server settings: *enable-query=true* & *query.port=25565*
 * Multi Theft Auto (ASE)
 * Natural Selection 2 (A2S) - Server query port is server port+1
+* Quake 2 (Quake 2)
 * Quake 3 (Quake 3)
+* Quake Live (A2S)
 * Red Orchestra 2 (A2S) - Server query port is 27015
 * Rust (A2S)
 * San Andreas Multiplayer (Custom) - Player information will not be returned if count is over 256. [Info](http://wiki.sa-mp.com/wiki/Query_Mechanism#Limitations)

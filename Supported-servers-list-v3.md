@@ -12,6 +12,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Battlefield 2 (Gamespy v3) - Default server query port is 29900, Is Gamespy v3 but challenge is not required
 * Battlefield 3 (Custom) - Server default query port is client connect port + 22000
 * Battlefield 4 (Custom) - Server default query port is client connect port + 22000
+* Battlefield Bad Company 2 (Custom) - Default server query port is 48888
 * Battlefield Hardline (Custom) - Server default query port is client connect port + 22000
 * Call of Duty 2 (Quake3)
 * Call of Duty 4 (Quake3)
@@ -36,6 +37,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Minecraft (Gamespy v3) - Requires Minecraft 1.8+ [Reference](https://github.com/xPaw/PHP-Minecraft-Query). Requires server settings: *enable-query=true* & *query.port=25565*
 * Multi Theft Auto (ASE)
 * Natural Selection 2 (A2S) - Server query port is server port+1
+* Project Reality: Battlefield 2 (Gamespy v3) - Default server query port is 29900.
 * Quake 2 (Quake 2)
 * Quake 3 (Quake 3)
 * Quake Live (A2S)

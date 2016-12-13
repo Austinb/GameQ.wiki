@@ -26,6 +26,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Day of Defeat (A2S)
 * Day of Defeat: Source (A2S)
 * Fortress Forever (A2S)
+* Frontlines: Fuel of War (Custom) - Server query port is server port+2. Player info unavailable.
 * Garry's Mod (A2S)
 * GRAV Online (A2S)
 * Half Life 2: Deathmatch (A2S)

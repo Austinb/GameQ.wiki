@@ -47,6 +47,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * San Andreas Multiplayer (Custom) - Player information will not be returned if count is over 256. [Info](http://wiki.sa-mp.com/wiki/Query_Mechanism#Limitations)
 * Soldat (ASE) - Server query port is server port+123
 * Space Engineers (A2S)
+* Squad (A2S) - Server query port is server port+19378, query port can be defined by server
 * Starmade (Custom)
 * The Ship (A2S)
 * Team Fortress 2 (A2S)

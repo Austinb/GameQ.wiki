@@ -25,6 +25,8 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * DayZ Standalone (A2S) - Standalone version of Armed Assault 2: DayZ Mod
 * Day of Defeat (A2S)
 * Day of Defeat: Source (A2S)
+* Days of War (A2S)
+* Enemy Territory: Quake Wars (Custom)
 * Fortress Forever (A2S)
 * Frontlines: Fuel of War (Custom) - Server query port is server port+2. Player info unavailable.
 * Garry's Mod (A2S)

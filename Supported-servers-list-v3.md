@@ -36,10 +36,11 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Killing Floor 2 (A2S) - Server default query port is client connect port + 7777
 * Left 4 Dead (A2S)
 * Left 4 Dead 2 (A2S)
-* Lost Heaven (Custom) - Server query port is server port+1
+* Lost Heaven (Custom) - Server query port is client port + 1
+* Medal of Honor Allied Assault - Server query port is client port + 97
 * Minecraft (Gamespy v3) - Requires Minecraft 1.8+ [Reference](https://github.com/xPaw/PHP-Minecraft-Query). Requires server settings: *enable-query=true* & *query.port=25565*
 * Multi Theft Auto (ASE)
-* Natural Selection 2 (A2S) - Server query port is server port+1
+* Natural Selection 2 (A2S) - Server query port is client port + 1
 * Project Reality: Battlefield 2 (Gamespy v3) - Default server query port is 29900.
 * Quake 2 (Quake 2)
 * Quake 3 (Quake 3)

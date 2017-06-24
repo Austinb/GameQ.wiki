@@ -1,7 +1,7 @@
 **[Version 3](Version-3)**
 * [API Documentation](http://austinb.github.io/GameQ/api/)
-* [Configuration](Configuration v3)
-* [Examples](Examples v3)
+* [Configuration-v3](Configuration v3)
+* [Examples-v3](Examples v3)
 * [License](License)
 * [Supported Servers](Supported-servers-list-v3)
 

@@ -17,6 +17,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Call of Duty 2 (Quake3)
 * Call of Duty 4 (Quake3)
 * Call of Duty: Modern Warfare 3 (A2S) - Server default query port is client connect port + 2
+* Conan Exiles (A2S)
 * Counter-Strike 1.5 (A2S)
 * Counter-Strike 1.6 (A2S)
 * Counter-Strike: Condition Zero (A2S)
@@ -32,6 +33,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Garry's Mod (A2S)
 * GRAV Online (A2S)
 * Half Life 2: Deathmatch (A2S)
+* Just Cause 2 Multiplayer (Gamespy 3)
 * Killing Floor (Unreal 2)
 * Killing Floor 2 (A2S) - Server default query port is client connect port + 7777
 * Left 4 Dead (A2S)

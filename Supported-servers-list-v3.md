@@ -48,6 +48,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Quake 3 (Quake 3)
 * Quake Live (A2S)
 * Red Orchestra 2 (A2S) - Server query port is 27015
+* Rising Storm 2 (A2S) - Server query port is 27015
 * Rust (A2S)
 * San Andreas Multiplayer (Custom) - Player information will not be returned if count is over 256. [Info](http://wiki.sa-mp.com/wiki/Query_Mechanism#Limitations)
 * Soldat (ASE) - Server query port is server port+123

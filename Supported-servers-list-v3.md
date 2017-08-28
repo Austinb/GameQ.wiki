@@ -32,6 +32,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Frontlines: Fuel of War (Custom) - Server query port is server port+2. Player info unavailable.
 * Garry's Mod (A2S)
 * GRAV Online (A2S)
+* GTA 5: FiveM - [https://fivem.net/](https://fivem.net/) (Custom)
 * Half Life 2: Deathmatch (A2S)
 * Just Cause 2 Multiplayer (Gamespy 3)
 * Killing Floor (Unreal 2)

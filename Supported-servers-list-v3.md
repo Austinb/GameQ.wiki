@@ -34,6 +34,8 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * GRAV Online (A2S)
 * GTA 5: FiveM - [https://fivem.net/](https://fivem.net/) (Custom)
 * Half Life 2: Deathmatch (A2S)
+* Star Wars Jedi Knight II: Outcast
+* Star Wars Jedi Knight: Jedi Academy
 * Just Cause 2 Multiplayer (Gamespy 3)
 * Killing Floor (Unreal 2)
 * Killing Floor 2 (A2S) - Server default query port is client connect port + 7777

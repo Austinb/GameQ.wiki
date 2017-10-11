@@ -1,4 +1,4 @@
-#GameQ
+# GameQ
 
 ### Project Status
 Version 3 is production ready but may still contain some minor bugs.  Please provide any feedback and information when using v3 as a lot of core changes were made. 

@@ -1,3 +1,6 @@
+* [New protocols](#new-protocols)
+* [Github Issues](#issues)
+
 Testing was added into Version 3 to help guard against breaking changes mainly for the older protocols with little to no documentation available.  At a minimum every protocol class (i.e. Source, Gamespy3, etc...) should have a set of tests including any new extensions of a protocol class such as Css and Minecraft.  Most tests just include real server response data and the processed response. Adding a new test is pretty straight forward.
 
 1. You will need to make sure you have installed all the required development dependencies from composer so you are able to generate test data and run tests. `composer install --optimize-autoloader --dev`
@@ -19,6 +22,10 @@ Testing was added into Version 3 to help guard against breaking changes mainly f
 
 6. If everything looks good and passes create a new [Pull Request](https://github.com/Austinb/GameQ/pulls).  Your pull request will be tested so if it passes you are good to go. If it does not pass please make the necessary changes so that the tests pass. 
 
+### New protocols
+
 If you are adding a test for a new protocol class that does not extend an existing protocol you will need to add other tests such as checking the packets being sent out and any challenge parsing.  A good place to start would be with the Source protocol test file at _./tests/Protocols/Source.php_.  Other tests maybe required as well depending on what the protocol class does. When you are comfortable with the tests please create a new [Pull Request](https://github.com/Austinb/GameQ/pulls).  Any required changes/fixes can be discussed there. 
+
+### Issues
 
 Tests for specific Github issues should be made using the issue number (i.e. Issue100.php) to assure the bug does not show back up at a later date due to another change.  These tests should be added to the _./tests/Issues/_ folder. 

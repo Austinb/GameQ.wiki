@@ -2,8 +2,10 @@
 * [New Protocols](#new-protocols)
 * [Github Issues](#issues)
 
-### Building Tests
 Testing was added into Version 3 to help guard against breaking changes mainly for the older protocols with little to no documentation available.  At a minimum every protocol class (i.e. Source, Gamespy3, etc...) should have a set of tests including any new extensions of a protocol class such as Css and Minecraft.  Most tests just include real server response data and the processed response. Adding a new test is pretty straight forward.
+
+### Building Tests
+This example is for building tests for a game that extends an existing protocol such as Counter-Strike Source which extends the Source protocol.  If you are creating a new protocol class from scratch please see [New Protocols](#new-protocols) for more information. 
 
 1. You will need to make sure you have installed all the required development dependencies from composer so you are able to generate test data and run tests. `composer install --optimize-autoloader --dev`
 

@@ -44,6 +44,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Lost Heaven (Custom) - Server query port is client port + 1
 * Medal of Honor Allied Assault - Server query port is client port + 97
 * Minecraft (Gamespy v3) - Requires Minecraft 1.8+ [Reference](https://github.com/xPaw/PHP-Minecraft-Query). Requires server settings: *enable-query=true* & *query.port=25565*
+* Minecraft PE/BE (Gamespy v3) - Default server query port is 19132
 * Multi Theft Auto (ASE)
 * Natural Selection 2 (A2S) - Server query port is client port + 1
 * Project Reality: Battlefield 2 (Gamespy v3) - Default server query port is 29900.
@@ -58,6 +59,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Space Engineers (A2S)
 * Squad (A2S) - Server query port is server port+19378, query port can be defined by server
 * Starmade (Custom)
+* The Forrest (A2S) - Sever query port is server port + 1
 * The Ship (A2S)
 * Team Fortress 2 (A2S)
 * Teeworlds (Custom)

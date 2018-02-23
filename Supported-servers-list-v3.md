@@ -61,11 +61,11 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Space Engineers (A2S)
 * Squad (A2S) - Server query port is server port + 19378, query port can be defined by server
 * Starmade (Custom)
+* Team Fortress 2 (A2S)
+* Teeworlds (Custom)
 * The Forrest (A2S) - Sever query port is server port + 1
 * The Ship (A2S)
 * Tibia (Custom) - Server query response is XML
-* Team Fortress 2 (A2S)
-* Teeworlds (Custom)
 * Unturned (A2S) - Server query port is server port + 1
 * Unreal Tournament (Gamespy v1) - Server query port is server port + 1
 * Unreal Tournament 3 (Gamespy v3) - Default port 6500

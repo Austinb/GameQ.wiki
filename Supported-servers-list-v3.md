@@ -7,7 +7,8 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * ARK: Survival Evolved (A2S) - Server default query port is client connect port + 19238
 * Armed Assault 2: Operation Arrowhead (A2S)
 * Armed Assault 2: DayZ Mod (A2S)
-* Armed Assault 3 (A2S) - Server query port is server port+1
+* Armed Assault 3 (A2S) - Server query port is server port + 1
+* Battalion 1944 (A2S) - Server query port is server port + 3
 * Battlefield 1942 (Gamespy v1) - Default server query port is 23000
 * Battlefield 2 (Gamespy v3) - Default server query port is 29900, Is Gamespy v3 but challenge is not required
 * Battlefield 3 (Custom) - Server default query port is client connect port + 22000
@@ -27,6 +28,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Day of Defeat (A2S)
 * Day of Defeat: Source (A2S)
 * Days of War (A2S)
+* Empyrion - Galactic Survival (A2S) - Server query port is server port + 1
 * Enemy Territory: Quake Wars (Custom)
 * Fortress Forever (A2S)
 * Frontlines: Fuel of War (Custom) - Server query port is server port+2. Player info unavailable.

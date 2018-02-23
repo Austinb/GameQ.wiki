@@ -31,7 +31,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Empyrion - Galactic Survival (A2S) - Server query port is server port + 1
 * Enemy Territory: Quake Wars (Custom)
 * Fortress Forever (A2S)
-* Frontlines: Fuel of War (Custom) - Server query port is server port+2. Player info unavailable.
+* Frontlines: Fuel of War (Custom) - Server query port is server port + 2. Player info unavailable.
 * Garry's Mod (A2S)
 * GRAV Online (A2S)
 * GTA 5: FiveM - [https://fivem.net/](https://fivem.net/) (Custom)
@@ -57,18 +57,19 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Rising Storm 2 (A2S) - Server query port is 27015
 * Rust (A2S)
 * San Andreas Multiplayer (Custom) - Player information will not be returned if count is over 256. [Info](http://wiki.sa-mp.com/wiki/Query_Mechanism#Limitations)
-* Soldat (ASE) - Server query port is server port+123
+* Soldat (ASE) - Server query port is server port + 123
 * Space Engineers (A2S)
-* Squad (A2S) - Server query port is server port+19378, query port can be defined by server
+* Squad (A2S) - Server query port is server port + 19378, query port can be defined by server
 * Starmade (Custom)
 * The Forrest (A2S) - Sever query port is server port + 1
 * The Ship (A2S)
+* Tibia (Custom) - Server query response is XML
 * Team Fortress 2 (A2S)
 * Teeworlds (Custom)
-* Unturned (A2S) - Server query port is server port+1
-* Unreal Tournament (Gamespy v1) - Server query port is server port+1
+* Unturned (A2S) - Server query port is server port + 1
+* Unreal Tournament (Gamespy v1) - Server query port is server port + 1
 * Unreal Tournament 3 (Gamespy v3) - Default port 6500
-* Unreal Tournament 2004 (Unreal v2) - Server query port is server port+10
+* Unreal Tournament 2004 (Unreal v2) - Server query port is server port + 10
 * Warsow (Quake 3)
 * Wurm Unlimited (A2S) - Server query port seems to be 27016 regardless of the client port
 

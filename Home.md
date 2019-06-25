@@ -7,7 +7,7 @@ Version 2 is closed.  We are not accepting any changes or pull requests includin
 
 ### Requirements & Installation
 * [Version 2](Version-2) - PHP 5.3+
-* [Version 3](Version-3) - PHP 5.4.14+
+* [Version 3](Version-3) - PHP 5.6.40+
 
 ### License
 See the [[License]] page for more information

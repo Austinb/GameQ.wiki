@@ -21,6 +21,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Conan Exiles (A2S)
 * Counter-Strike 1.5 (A2S)
 * Counter-Strike 1.6 (A2S)
+* Counter-Strike 2d (Custom) - Server default query port is the same as client connect port
 * Counter-Strike: Condition Zero (A2S)
 * Counter-Strike: Global Offensive (A2S) 
 * Counter-Strike: Source (A2S) 

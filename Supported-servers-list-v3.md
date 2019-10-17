@@ -38,8 +38,6 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * GRAV Online (A2S)
 * GTA 5: FiveM - [https://fivem.net/](https://fivem.net/) (Custom)
 * Half Life 2: Deathmatch (A2S)
-* Star Wars Jedi Knight II: Outcast
-* Star Wars Jedi Knight: Jedi Academy
 * Just Cause 2 Multiplayer (Gamespy 3)
 * Killing Floor (Unreal 2)
 * Killing Floor 2 (A2S) - Server default query port is client connect port + 7777
@@ -51,6 +49,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Minecraft PE/BE (Gamespy v3) - Default server query port is 19132
 * Multi Theft Auto (ASE)
 * Natural Selection 2 (A2S) - Server query port is client port + 1
+* PixARK (A2S) - Server default query port is client connect port + 19238
 * Project Reality: Battlefield 2 (Gamespy v3) - Default server query port is 29900.
 * Quake 2 (Quake 2)
 * Quake 3 (Quake 3)
@@ -63,6 +62,8 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Space Engineers (A2S)
 * Squad (A2S) - Server query port is server port + 19378, query port can be defined by server
 * Starmade (Custom)
+* Star Wars Jedi Knight II: Outcast
+* Star Wars Jedi Knight: Jedi Academy
 * Team Fortress 2 (A2S)
 * Teeworlds (Custom)
 * The Forrest (A2S) - Sever query port is server port + 1

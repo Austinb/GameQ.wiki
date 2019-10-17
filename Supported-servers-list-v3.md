@@ -25,6 +25,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Counter-Strike: Condition Zero (A2S)
 * Counter-Strike: Global Offensive (A2S) 
 * Counter-Strike: Source (A2S) 
+* Dark and Light (A2S) - Server default query port is client connect port + 19238
 * DayZ Standalone (A2S) - Standalone version of Armed Assault 2: DayZ Mod
 * Day of Defeat (A2S)
 * Day of Defeat: Source (A2S)

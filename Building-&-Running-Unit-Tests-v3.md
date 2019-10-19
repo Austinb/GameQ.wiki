@@ -24,7 +24,9 @@ This example is for building tests for a game that extends an existing protocol 
 
 5. Once you have your tests built and passing check them for the PSR-2 code standard.  The standard covers tests as well and if it does not pass the build will fail.  You can check your test code with the following command: `vendor/bin/phpcs src tests --extensions=php --ignore=bootstrap --report=checkstyle --report-file=build/logs/checkstyle.xml --standard=build/config/phpcs.xml -v`
 
-6. If everything looks good and passes create a new [Pull Request](https://github.com/Austinb/GameQ/pulls).  Your pull request will be tested so if it passes you are good to go. If it does not pass please make the necessary changes so that the tests pass. 
+6. Finally check your code with the PHP Mess Detector (PHPMD) to make sure you are not breaking any best practices.  You can run the check with the following command: `vendor/bin/phpmd src,tests xml build/config/phpmd.xml`. This command will take a couple of minutes to run and does not provide any feedback until it is complete.  If you have changes that are failing the PHPMD checks you can still create a pull request. 
+
+7. If everything looks good and passes create a new [Pull Request](https://github.com/Austinb/GameQ/pulls).  Your pull request will be tested so if it passes you are good to go. If it does not pass please make the necessary changes so that the tests pass. 
 
 ### New protocols
 

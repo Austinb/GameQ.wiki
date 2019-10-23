@@ -66,6 +66,7 @@ List format: Game Name (Protocol(1)) - Relevant notes or information
 * Star Wars Jedi Knight: Jedi Academy
 * Team Fortress 2 (A2S)
 * Teeworlds (Custom)
+* Terraria (Tshock) - Server default query port is client connect port + 101
 * The Forrest (A2S) - Sever query port is server port + 1
 * The Ship (A2S)
 * Tibia (Custom) - Server query response is XML
